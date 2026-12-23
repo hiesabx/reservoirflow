@@ -48,11 +48,19 @@ jobs:
           pip install .
           pip install -r docs/requirements.txt
 
+      # - name: Build HTML
+      #   run: | 
+      #     cd docs/
+      #     make html
+      #     # sphinx-build -b html source/ build/html/ -a
+
       - name: Build HTML
-        run: | 
+        env:
+          PYVISTA_OFF_SCREEN: "true"
+          PYVISTA_JUPYTER_BACKEND: "html" # "static" or "html" for interactive 3D plots in docs
+        run: |
           cd docs/
-          make html
-          # sphinx-build -b html source/ build/html/ -a
+          xvfb-run -a make html
 
       - name: Run ghp-import
         run: | 
