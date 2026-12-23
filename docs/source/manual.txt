@@ -1,3 +1,9 @@
+# Export docs only: 
+uv export --only-group docs --no-hashes -o docs/requirements.txt
+
+# Export docs with base dependencies:
+uv pip compile pyproject.toml --group "pyproject.toml:docs" -o docs/requirements.txt
+
 # Navigate to doc folder:
 cd docs
 
@@ -24,6 +30,8 @@ pip install -e ..
     sphinx-build -b html source/ build/html/ -a
     ## cmd:
     make.bat clean html | make.bat html
+    ## single html:
+    sphinx-build -b singlehtml source/ build/singlehtml/ -a
 
 # Run livereload:
 python run_livereload.py

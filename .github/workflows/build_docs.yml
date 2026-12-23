@@ -25,9 +25,8 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
-          cache-dependency-path: |
-            docs/requirements.txt
-        
+          cache-dependency-path: pyproject.toml
+
       - name: Install system packages
         run: |
           sudo apt-get update
@@ -35,8 +34,9 @@ jobs:
 
       - name: Install Python packages
         run: |
-          python -m pip install --upgrade pip
-          pip install . -r docs/requirements.txt
+          pip install . --group docs
+          # python -m pip install --upgrade pip
+          # pip install . -r docs/requirements.txt
 
       - name: Build HTML
         env:
