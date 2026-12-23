@@ -44,6 +44,12 @@ Documentation = "https://reservoirflow.hiesab.com/"
 GitHub = "https://github.com/hiesabx/reservoirflow"
 
 [dependency-groups]
+cpu = [
+    "torch>=2.7.0",
+    ]
+gpu = [
+    "torch>=2.7.0",
+    ]
 test = [
     "pytest>=8.0",
 ]
@@ -62,7 +68,6 @@ dev = [
     { include-group = "docs" },
     { include-group = "test" },
     "ipykernel>=7.3.0",
-    "torch>=2.7.0",
     "seaborn",
     "livereload>=2.7.0",
     "ollama>=0.6.3",
@@ -72,10 +77,20 @@ dev = [
 [tool.ruff]
 target-version = "py311"
 
+[tool.uv]
+default-groups = ["dev", "gpu"]
+conflicts = [[{ group = "cpu" }, { group = "gpu" }]]
+
 [tool.uv.sources]
 torch = [
-  { index = "pytorch-cu128", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+  { index = "pytorch-cpu", group = "cpu" },
+  { index = "pytorch-cu128", group = "gpu", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
 ]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
 
 [[tool.uv.index]]
 name = "pytorch-cu128"
