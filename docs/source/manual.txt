@@ -23,7 +23,7 @@ cd docs
     sphinx-apidoc -o source/api/ ../reservoirflow/ --tocfile api -d 1 -feE
 
 # Install reservoirflow library:
-pip install -e ..
+pip install -e .
 
 # Build html:
     ## sphinx-build:
