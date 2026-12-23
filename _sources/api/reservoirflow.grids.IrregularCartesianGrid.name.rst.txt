@@ -1,0 +1,6 @@
+reservoirflow.grids.IrregularCartesianGrid.name
+===============================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. autoattribute:: IrregularCartesianGrid.name

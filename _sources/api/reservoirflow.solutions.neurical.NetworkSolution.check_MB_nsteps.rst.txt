@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.NetworkSolution.check\_MB\_nsteps
+==================================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: NetworkSolution.check_MB_nsteps

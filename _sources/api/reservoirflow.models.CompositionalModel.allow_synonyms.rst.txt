@@ -1,0 +1,6 @@
+reservoirflow.models.CompositionalModel.allow\_synonyms
+=======================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: CompositionalModel.allow_synonyms

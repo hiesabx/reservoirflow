@@ -1,0 +1,74 @@
+SingleCellWell
+==============
+
+.. currentmodule:: reservoirflow.wells
+
+.. autoclass:: SingleCellWell
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~SingleCellWell.factors
+      
+      
+        ~SingleCellWell.name
+      
+      
+        ~SingleCellWell.unit
+      
+      
+        ~SingleCellWell.units
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~SingleCellWell.allow_synonyms
+      
+      
+        ~SingleCellWell.report
+      
+      
+        ~SingleCellWell.set_cell_id
+      
+      
+        ~SingleCellWell.set_constrain
+      
+      
+        ~SingleCellWell.set_n_threads
+      
+      
+        ~SingleCellWell.set_props
+      
+      
+        ~SingleCellWell.set_q
+      
+      
+        ~SingleCellWell.set_r
+      
+      
+        ~SingleCellWell.set_s
+      
+      
+        ~SingleCellWell.set_units
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

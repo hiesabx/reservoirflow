@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.name
+=======================================
+
+.. currentmodule:: reservoirflow.models
+
+.. autoattribute:: BlackOilModel.name

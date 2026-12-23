@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.total\_error
+==========================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. autoproperty:: PinnSolution.total_error

@@ -1,0 +1,6 @@
+reservoirflow.scalers.DummyScaler.transform
+===========================================
+
+.. currentmodule:: reservoirflow.scalers
+
+.. automethod:: DummyScaler.transform

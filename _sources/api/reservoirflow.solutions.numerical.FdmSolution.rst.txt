@@ -1,0 +1,62 @@
+FdmSolution
+===========
+
+.. currentmodule:: reservoirflow.solutions.numerical
+
+.. autoclass:: FdmSolution
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~FdmSolution.name
+      
+      
+        ~FdmSolution.total_error
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~FdmSolution.check_MB
+      
+      
+        ~FdmSolution.check_MB_nsteps
+      
+      
+        ~FdmSolution.get_cell_eq
+      
+      
+        ~FdmSolution.get_cells_eq
+      
+      
+        ~FdmSolution.get_matrices_symb
+      
+      
+        ~FdmSolution.get_matrices_vect
+      
+      
+        ~FdmSolution.run
+      
+      
+        ~FdmSolution.solve
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

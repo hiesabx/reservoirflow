@@ -1,0 +1,68 @@
+MinMaxScaler
+============
+
+.. currentmodule:: reservoirflow.scalers
+
+.. autoclass:: MinMaxScaler
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~MinMaxScaler.input_range
+      
+      
+        ~MinMaxScaler.name
+      
+      
+        ~MinMaxScaler.output_range
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~MinMaxScaler.fit
+      
+      
+        ~MinMaxScaler.fit_transform
+      
+      
+        ~MinMaxScaler.get_factors
+      
+      
+        ~MinMaxScaler.get_input_range
+      
+      
+        ~MinMaxScaler.get_output_range
+      
+      
+        ~MinMaxScaler.inverse_transform
+      
+      
+        ~MinMaxScaler.set_input_range
+      
+      
+        ~MinMaxScaler.set_output_range
+      
+      
+        ~MinMaxScaler.transform
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

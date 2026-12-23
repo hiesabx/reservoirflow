@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.update\_scalers
+==================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: BlackOilModel.update_scalers

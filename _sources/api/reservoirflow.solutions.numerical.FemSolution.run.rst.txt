@@ -1,0 +1,6 @@
+reservoirflow.solutions.numerical.FemSolution.run
+=================================================
+
+.. currentmodule:: reservoirflow.solutions.numerical
+
+.. automethod:: FemSolution.run

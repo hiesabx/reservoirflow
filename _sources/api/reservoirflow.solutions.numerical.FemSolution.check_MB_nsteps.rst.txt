@@ -1,0 +1,6 @@
+reservoirflow.solutions.numerical.FemSolution.check\_MB\_nsteps
+===============================================================
+
+.. currentmodule:: reservoirflow.solutions.numerical
+
+.. automethod:: FemSolution.check_MB_nsteps

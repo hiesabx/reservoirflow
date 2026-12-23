@@ -1,0 +1,56 @@
+NetworkSolution
+===============
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. autoclass:: NetworkSolution
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~NetworkSolution.name
+      
+      
+        ~NetworkSolution.total_error
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~NetworkSolution.add
+      
+      
+        ~NetworkSolution.check_MB
+      
+      
+        ~NetworkSolution.check_MB_nsteps
+      
+      
+        ~NetworkSolution.run
+      
+      
+        ~NetworkSolution.solve
+      
+      
+        ~NetworkSolution.train
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

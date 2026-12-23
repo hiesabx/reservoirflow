@@ -1,0 +1,6 @@
+reservoirflow.wells.SingleCellWell.allow\_synonyms
+==================================================
+
+.. currentmodule:: reservoirflow.wells
+
+.. automethod:: SingleCellWell.allow_synonyms

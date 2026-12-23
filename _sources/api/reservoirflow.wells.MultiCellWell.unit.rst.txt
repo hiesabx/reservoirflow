@@ -1,0 +1,6 @@
+reservoirflow.wells.MultiCellWell.unit
+======================================
+
+.. currentmodule:: reservoirflow.wells
+
+.. autoattribute:: MultiCellWell.unit

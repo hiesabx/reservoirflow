@@ -1,0 +1,6 @@
+reservoirflow.plots.Plot.report
+===============================
+
+.. currentmodule:: reservoirflow.plots
+
+.. automethod:: Plot.report

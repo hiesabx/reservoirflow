@@ -1,0 +1,50 @@
+FemSolution
+===========
+
+.. currentmodule:: reservoirflow.solutions.numerical
+
+.. autoclass:: FemSolution
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~FemSolution.name
+      
+      
+        ~FemSolution.total_error
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~FemSolution.check_MB
+      
+      
+        ~FemSolution.check_MB_nsteps
+      
+      
+        ~FemSolution.run
+      
+      
+        ~FemSolution.solve
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

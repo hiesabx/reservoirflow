@@ -1,0 +1,6 @@
+reservoirflow.wells.SingleCellWell.report
+=========================================
+
+.. currentmodule:: reservoirflow.wells
+
+.. automethod:: SingleCellWell.report

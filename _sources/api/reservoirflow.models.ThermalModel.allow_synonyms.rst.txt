@@ -1,0 +1,6 @@
+reservoirflow.models.ThermalModel.allow\_synonyms
+=================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: ThermalModel.allow_synonyms

@@ -1,0 +1,6 @@
+reservoirflow.wells.MultiCellWell.report
+========================================
+
+.. currentmodule:: reservoirflow.wells
+
+.. automethod:: MultiCellWell.report

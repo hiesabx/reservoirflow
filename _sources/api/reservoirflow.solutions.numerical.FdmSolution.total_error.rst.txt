@@ -1,0 +1,6 @@
+reservoirflow.solutions.numerical.FdmSolution.total\_error
+==========================================================
+
+.. currentmodule:: reservoirflow.solutions.numerical
+
+.. autoproperty:: FdmSolution.total_error

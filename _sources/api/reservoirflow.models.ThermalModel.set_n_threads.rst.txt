@@ -1,0 +1,6 @@
+reservoirflow.models.ThermalModel.set\_n\_threads
+=================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: ThermalModel.set_n_threads

@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.add\_module
+=========================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.add_module

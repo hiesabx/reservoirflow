@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.set\_extra\_state
+===============================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.set_extra_state

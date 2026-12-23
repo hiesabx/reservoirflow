@@ -1,0 +1,6 @@
+reservoirflow.grids.IrregularCartesianGrid.report
+=================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: IrregularCartesianGrid.report

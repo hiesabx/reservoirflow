@@ -1,0 +1,53 @@
+DirectionalWell
+===============
+
+.. currentmodule:: reservoirflow.wells
+
+.. autoclass:: DirectionalWell
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~DirectionalWell.factors
+      
+      
+        ~DirectionalWell.name
+      
+      
+        ~DirectionalWell.unit
+      
+      
+        ~DirectionalWell.units
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~DirectionalWell.report
+      
+      
+        ~DirectionalWell.set_n_threads
+      
+      
+        ~DirectionalWell.set_units
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.print\_solutions
+===================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: BlackOilModel.print_solutions

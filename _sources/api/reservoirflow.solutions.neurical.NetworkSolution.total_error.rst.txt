@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.NetworkSolution.total\_error
+=============================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. autoproperty:: NetworkSolution.total_error

@@ -1,0 +1,56 @@
+DeepONetSolution
+================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. autoclass:: DeepONetSolution
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~DeepONetSolution.name
+      
+      
+        ~DeepONetSolution.total_error
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~DeepONetSolution.add
+      
+      
+        ~DeepONetSolution.check_MB
+      
+      
+        ~DeepONetSolution.check_MB_nsteps
+      
+      
+        ~DeepONetSolution.run
+      
+      
+        ~DeepONetSolution.solve
+      
+      
+        ~DeepONetSolution.train
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

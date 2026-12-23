@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.get\_n\_max
+====================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: RegularCartesianGrid.get_n_max

@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.get\_cell\_Ay
+======================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: RegularCartesianGrid.get_cell_Ay

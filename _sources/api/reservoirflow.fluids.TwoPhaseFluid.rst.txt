@@ -1,0 +1,59 @@
+TwoPhaseFluid
+=============
+
+.. currentmodule:: reservoirflow.fluids
+
+.. autoclass:: TwoPhaseFluid
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~TwoPhaseFluid.factors
+      
+      
+        ~TwoPhaseFluid.name
+      
+      
+        ~TwoPhaseFluid.unit
+      
+      
+        ~TwoPhaseFluid.units
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~TwoPhaseFluid.allow_synonyms
+      
+      
+        ~TwoPhaseFluid.report
+      
+      
+        ~TwoPhaseFluid.set_comp
+      
+      
+        ~TwoPhaseFluid.set_n_threads
+      
+      
+        ~TwoPhaseFluid.set_units
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

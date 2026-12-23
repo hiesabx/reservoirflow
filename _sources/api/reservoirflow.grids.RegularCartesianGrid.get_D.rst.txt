@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.get\_D
+===============================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: RegularCartesianGrid.get_D

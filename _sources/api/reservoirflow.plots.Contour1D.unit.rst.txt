@@ -1,0 +1,6 @@
+reservoirflow.plots.Contour1D.unit
+==================================
+
+.. currentmodule:: reservoirflow.plots
+
+.. autoattribute:: Contour1D.unit

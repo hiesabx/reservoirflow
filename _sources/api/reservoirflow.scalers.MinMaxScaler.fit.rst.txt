@@ -1,0 +1,6 @@
+reservoirflow.scalers.MinMaxScaler.fit
+======================================
+
+.. currentmodule:: reservoirflow.scalers
+
+.. automethod:: MinMaxScaler.fit

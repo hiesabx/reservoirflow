@@ -1,0 +1,50 @@
+D2P3Solution
+============
+
+.. currentmodule:: reservoirflow.solutions.analytical
+
+.. autoclass:: D2P3Solution
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~D2P3Solution.name
+      
+      
+        ~D2P3Solution.total_error
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~D2P3Solution.check_MB
+      
+      
+        ~D2P3Solution.check_MB_nsteps
+      
+      
+        ~D2P3Solution.run
+      
+      
+        ~D2P3Solution.solve
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

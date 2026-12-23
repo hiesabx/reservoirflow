@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.generate\_data
+============================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.generate_data

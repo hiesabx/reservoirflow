@@ -1,0 +1,71 @@
+SinglePhaseFluid
+================
+
+.. currentmodule:: reservoirflow.fluids
+
+.. autoclass:: SinglePhaseFluid
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~SinglePhaseFluid.factors
+      
+      
+        ~SinglePhaseFluid.name
+      
+      
+        ~SinglePhaseFluid.unit
+      
+      
+        ~SinglePhaseFluid.units
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~SinglePhaseFluid.allow_synonyms
+      
+      
+        ~SinglePhaseFluid.report
+      
+      
+        ~SinglePhaseFluid.set_B
+      
+      
+        ~SinglePhaseFluid.set_comp
+      
+      
+        ~SinglePhaseFluid.set_mu
+      
+      
+        ~SinglePhaseFluid.set_n_threads
+      
+      
+        ~SinglePhaseFluid.set_props
+      
+      
+        ~SinglePhaseFluid.set_rho
+      
+      
+        ~SinglePhaseFluid.set_units
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

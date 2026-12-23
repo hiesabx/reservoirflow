@@ -1,0 +1,6 @@
+reservoirflow.models.Model.clear\_solutions
+===========================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: Model.clear_solutions

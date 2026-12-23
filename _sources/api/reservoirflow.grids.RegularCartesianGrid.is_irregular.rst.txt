@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.is\_irregular
+======================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. autoproperty:: RegularCartesianGrid.is_irregular

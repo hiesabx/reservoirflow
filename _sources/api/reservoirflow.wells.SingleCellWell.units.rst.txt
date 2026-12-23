@@ -1,0 +1,6 @@
+reservoirflow.wells.SingleCellWell.units
+========================================
+
+.. currentmodule:: reservoirflow.wells
+
+.. autoattribute:: SingleCellWell.units

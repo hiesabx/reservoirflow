@@ -1,0 +1,6 @@
+reservoirflow.grids.IrregularCartesianGrid.factors
+==================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. autoattribute:: IrregularCartesianGrid.factors

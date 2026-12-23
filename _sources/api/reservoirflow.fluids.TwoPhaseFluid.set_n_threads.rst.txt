@@ -1,0 +1,6 @@
+reservoirflow.fluids.TwoPhaseFluid.set\_n\_threads
+==================================================
+
+.. currentmodule:: reservoirflow.fluids
+
+.. automethod:: TwoPhaseFluid.set_n_threads

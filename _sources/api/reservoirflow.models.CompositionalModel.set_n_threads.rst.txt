@@ -1,0 +1,6 @@
+reservoirflow.models.CompositionalModel.set\_n\_threads
+=======================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: CompositionalModel.set_n_threads

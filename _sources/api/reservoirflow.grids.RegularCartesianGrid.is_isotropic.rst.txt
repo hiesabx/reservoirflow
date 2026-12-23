@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.is\_isotropic
+======================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. autoproperty:: RegularCartesianGrid.is_isotropic

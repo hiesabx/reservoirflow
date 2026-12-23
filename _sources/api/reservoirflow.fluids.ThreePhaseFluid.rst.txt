@@ -1,0 +1,59 @@
+ThreePhaseFluid
+===============
+
+.. currentmodule:: reservoirflow.fluids
+
+.. autoclass:: ThreePhaseFluid
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~ThreePhaseFluid.factors
+      
+      
+        ~ThreePhaseFluid.name
+      
+      
+        ~ThreePhaseFluid.unit
+      
+      
+        ~ThreePhaseFluid.units
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~ThreePhaseFluid.allow_synonyms
+      
+      
+        ~ThreePhaseFluid.report
+      
+      
+        ~ThreePhaseFluid.set_comp
+      
+      
+        ~ThreePhaseFluid.set_n_threads
+      
+      
+        ~ThreePhaseFluid.set_units
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

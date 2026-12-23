@@ -1,0 +1,6 @@
+reservoirflow.scalers.MinMaxScaler.name
+=======================================
+
+.. currentmodule:: reservoirflow.scalers
+
+.. autoattribute:: MinMaxScaler.name

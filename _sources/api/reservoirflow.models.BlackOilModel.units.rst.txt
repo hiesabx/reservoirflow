@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.units
+========================================
+
+.. currentmodule:: reservoirflow.models
+
+.. autoattribute:: BlackOilModel.units

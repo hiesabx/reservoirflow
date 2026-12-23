@@ -1,0 +1,6 @@
+reservoirflow.solutions.numerical.FdmSolution.name
+==================================================
+
+.. currentmodule:: reservoirflow.solutions.numerical
+
+.. autoattribute:: FdmSolution.name

@@ -1,0 +1,47 @@
+Solution
+========
+
+.. currentmodule:: reservoirflow.solutions
+
+.. autoclass:: Solution
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~Solution.total_error
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~Solution.check_MB
+      
+      
+        ~Solution.check_MB_nsteps
+      
+      
+        ~Solution.run
+      
+      
+        ~Solution.solve
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

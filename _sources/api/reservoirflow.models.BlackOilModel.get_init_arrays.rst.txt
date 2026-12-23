@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.get\_init\_arrays
+====================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: BlackOilModel.get_init_arrays

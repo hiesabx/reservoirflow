@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.NetworkSolution.train
+======================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: NetworkSolution.train

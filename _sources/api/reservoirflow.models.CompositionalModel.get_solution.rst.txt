@@ -1,0 +1,6 @@
+reservoirflow.models.CompositionalModel.get\_solution
+=====================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: CompositionalModel.get_solution

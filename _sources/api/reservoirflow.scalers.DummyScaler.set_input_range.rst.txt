@@ -1,0 +1,6 @@
+reservoirflow.scalers.DummyScaler.set\_input\_range
+===================================================
+
+.. currentmodule:: reservoirflow.scalers
+
+.. automethod:: DummyScaler.set_input_range

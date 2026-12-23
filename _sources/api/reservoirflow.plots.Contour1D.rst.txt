@@ -1,0 +1,62 @@
+Contour1D
+=========
+
+.. currentmodule:: reservoirflow.plots
+
+.. autoclass:: Contour1D
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~Contour1D.factors
+      
+      
+        ~Contour1D.name
+      
+      
+        ~Contour1D.unit
+      
+      
+        ~Contour1D.units
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~Contour1D.add
+      
+      
+        ~Contour1D.plot
+      
+      
+        ~Contour1D.plot_case
+      
+      
+        ~Contour1D.report
+      
+      
+        ~Contour1D.set_n_threads
+      
+      
+        ~Contour1D.set_units
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

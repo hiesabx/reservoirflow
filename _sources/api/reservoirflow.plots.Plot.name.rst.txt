@@ -1,0 +1,6 @@
+reservoirflow.plots.Plot.name
+=============================
+
+.. currentmodule:: reservoirflow.plots
+
+.. autoattribute:: Plot.name

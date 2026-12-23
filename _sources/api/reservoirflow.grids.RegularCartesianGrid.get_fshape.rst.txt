@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.get\_fshape
+====================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: RegularCartesianGrid.get_fshape

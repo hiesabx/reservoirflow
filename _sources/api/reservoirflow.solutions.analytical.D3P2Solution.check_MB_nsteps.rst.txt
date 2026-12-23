@@ -1,0 +1,6 @@
+reservoirflow.solutions.analytical.D3P2Solution.check\_MB\_nsteps
+=================================================================
+
+.. currentmodule:: reservoirflow.solutions.analytical
+
+.. automethod:: D3P2Solution.check_MB_nsteps

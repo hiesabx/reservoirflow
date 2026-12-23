@@ -1,0 +1,6 @@
+reservoirflow.fluids.MultiPhaseFluid.unit
+=========================================
+
+.. currentmodule:: reservoirflow.fluids
+
+.. autoattribute:: MultiPhaseFluid.unit

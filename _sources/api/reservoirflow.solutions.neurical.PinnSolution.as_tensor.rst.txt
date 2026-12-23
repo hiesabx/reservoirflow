@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.as\_tensor
+========================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.as_tensor

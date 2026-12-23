@@ -1,0 +1,6 @@
+reservoirflow.grids.IrregularCartesianGrid.set\_units
+=====================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: IrregularCartesianGrid.set_units

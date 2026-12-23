@@ -1,0 +1,6 @@
+reservoirflow.models.CompositionalModel.set\_units
+==================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: CompositionalModel.set_units

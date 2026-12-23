@@ -1,0 +1,6 @@
+reservoirflow.models.ThermalModel.get\_solution
+===============================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: ThermalModel.get_solution

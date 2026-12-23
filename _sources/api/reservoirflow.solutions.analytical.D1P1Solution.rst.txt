@@ -1,0 +1,50 @@
+D1P1Solution
+============
+
+.. currentmodule:: reservoirflow.solutions.analytical
+
+.. autoclass:: D1P1Solution
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~D1P1Solution.name
+      
+      
+        ~D1P1Solution.total_error
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~D1P1Solution.check_MB
+      
+      
+        ~D1P1Solution.check_MB_nsteps
+      
+      
+        ~D1P1Solution.run
+      
+      
+        ~D1P1Solution.solve
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

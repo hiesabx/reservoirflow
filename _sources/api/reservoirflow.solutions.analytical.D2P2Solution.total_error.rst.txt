@@ -1,0 +1,6 @@
+reservoirflow.solutions.analytical.D2P2Solution.total\_error
+============================================================
+
+.. currentmodule:: reservoirflow.solutions.analytical
+
+.. autoproperty:: D2P2Solution.total_error

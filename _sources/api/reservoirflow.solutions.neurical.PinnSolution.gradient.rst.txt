@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.gradient
+======================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.gradient

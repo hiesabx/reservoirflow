@@ -1,0 +1,6 @@
+reservoirflow.fluids.MultiPhaseFluid.name
+=========================================
+
+.. currentmodule:: reservoirflow.fluids
+
+.. autoattribute:: MultiPhaseFluid.name

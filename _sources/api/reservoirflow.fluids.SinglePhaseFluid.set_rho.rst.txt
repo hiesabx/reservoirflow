@@ -1,0 +1,6 @@
+reservoirflow.fluids.SinglePhaseFluid.set\_rho
+==============================================
+
+.. currentmodule:: reservoirflow.fluids
+
+.. automethod:: SinglePhaseFluid.set_rho

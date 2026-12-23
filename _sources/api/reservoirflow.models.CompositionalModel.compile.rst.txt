@@ -1,0 +1,6 @@
+reservoirflow.models.CompositionalModel.compile
+===============================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: CompositionalModel.compile

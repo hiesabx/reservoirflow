@@ -1,0 +1,83 @@
+CompositionalModel
+==================
+
+.. currentmodule:: reservoirflow.models
+
+.. autoclass:: CompositionalModel
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~CompositionalModel.factors
+      
+      
+        ~CompositionalModel.name
+      
+      
+        ~CompositionalModel.unit
+      
+      
+        ~CompositionalModel.units
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~CompositionalModel.allow_synonyms
+      
+      
+        ~CompositionalModel.clear_solutions
+      
+      
+        ~CompositionalModel.compile
+      
+      
+        ~CompositionalModel.get_solution
+      
+      
+        ~CompositionalModel.get_solutions
+      
+      
+        ~CompositionalModel.print_solutions
+      
+      
+        ~CompositionalModel.report
+      
+      
+        ~CompositionalModel.run
+      
+      
+        ~CompositionalModel.set_comp
+      
+      
+        ~CompositionalModel.set_n_threads
+      
+      
+        ~CompositionalModel.set_solution
+      
+      
+        ~CompositionalModel.set_units
+      
+      
+        ~CompositionalModel.solve
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

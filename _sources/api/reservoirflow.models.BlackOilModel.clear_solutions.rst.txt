@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.clear\_solutions
+===================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: BlackOilModel.clear_solutions

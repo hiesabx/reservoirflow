@@ -1,0 +1,6 @@
+reservoirflow.wells.MultiCellWell.name
+======================================
+
+.. currentmodule:: reservoirflow.wells
+
+.. autoattribute:: MultiCellWell.name

@@ -1,0 +1,182 @@
+BlackOilModel
+=============
+
+.. currentmodule:: reservoirflow.models
+
+.. autoclass:: BlackOilModel
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~BlackOilModel.factors
+      
+      
+        ~BlackOilModel.name
+      
+      
+        ~BlackOilModel.unit
+      
+      
+        ~BlackOilModel.units
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~BlackOilModel.allow_synonyms
+      
+      
+        ~BlackOilModel.calc_b_term
+      
+      
+        ~BlackOilModel.clear_solutions
+      
+      
+        ~BlackOilModel.compile
+      
+      
+        ~BlackOilModel.copy
+      
+      
+        ~BlackOilModel.get_X
+      
+      
+        ~BlackOilModel.get_alpha
+      
+      
+        ~BlackOilModel.get_cell_trans
+      
+      
+        ~BlackOilModel.get_cells_trans
+      
+      
+        ~BlackOilModel.get_cells_trans_diag
+      
+      
+        ~BlackOilModel.get_centers
+      
+      
+        ~BlackOilModel.get_data
+      
+      
+        ~BlackOilModel.get_df
+      
+      
+        ~BlackOilModel.get_domain
+      
+      
+        ~BlackOilModel.get_factors
+      
+      
+        ~BlackOilModel.get_init_arrays
+      
+      
+        ~BlackOilModel.get_scalers
+      
+      
+        ~BlackOilModel.get_shape
+      
+      
+        ~BlackOilModel.get_solution
+      
+      
+        ~BlackOilModel.get_solutions
+      
+      
+        ~BlackOilModel.get_time
+      
+      
+        ~BlackOilModel.get_values
+      
+      
+        ~BlackOilModel.plot
+      
+      
+        ~BlackOilModel.plot_solution
+      
+      
+        ~BlackOilModel.plot_solutions
+      
+      
+        ~BlackOilModel.print_solutions
+      
+      
+        ~BlackOilModel.report
+      
+      
+        ~BlackOilModel.run
+      
+      
+        ~BlackOilModel.save_gif
+      
+      
+        ~BlackOilModel.set_all_boundaries
+      
+      
+        ~BlackOilModel.set_boundaries
+      
+      
+        ~BlackOilModel.set_boundary
+      
+      
+        ~BlackOilModel.set_comp
+      
+      
+        ~BlackOilModel.set_n_threads
+      
+      
+        ~BlackOilModel.set_scalers
+      
+      
+        ~BlackOilModel.set_solution
+      
+      
+        ~BlackOilModel.set_units
+      
+      
+        ~BlackOilModel.set_well
+      
+      
+        ~BlackOilModel.show
+      
+      
+        ~BlackOilModel.solve
+      
+      
+        ~BlackOilModel.update_boundaries_rates
+      
+      
+        ~BlackOilModel.update_boundaries_rates_nsteps
+      
+      
+        ~BlackOilModel.update_pressures_shape
+      
+      
+        ~BlackOilModel.update_rates_shape
+      
+      
+        ~BlackOilModel.update_scalers
+      
+      
+        ~BlackOilModel.update_shapes
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.set\_n\_threads
+========================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: RegularCartesianGrid.set_n_threads

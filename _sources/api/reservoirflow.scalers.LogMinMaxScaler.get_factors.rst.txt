@@ -1,0 +1,6 @@
+reservoirflow.scalers.LogMinMaxScaler.get\_factors
+==================================================
+
+.. currentmodule:: reservoirflow.scalers
+
+.. automethod:: LogMinMaxScaler.get_factors

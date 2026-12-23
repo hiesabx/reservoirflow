@@ -1,0 +1,6 @@
+reservoirflow.wells.DirectionalWell.report
+==========================================
+
+.. currentmodule:: reservoirflow.wells
+
+.. automethod:: DirectionalWell.report

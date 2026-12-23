@@ -1,0 +1,6 @@
+reservoirflow.models.ThermalModel.print\_solutions
+==================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: ThermalModel.print_solutions

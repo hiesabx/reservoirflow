@@ -1,0 +1,6 @@
+reservoirflow.plots.Plot1D.set\_units
+=====================================
+
+.. currentmodule:: reservoirflow.plots
+
+.. automethod:: Plot1D.set_units

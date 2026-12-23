@@ -1,0 +1,6 @@
+reservoirflow.scalers.MinMaxScaler.input\_range
+===============================================
+
+.. currentmodule:: reservoirflow.scalers
+
+.. autoproperty:: MinMaxScaler.input_range

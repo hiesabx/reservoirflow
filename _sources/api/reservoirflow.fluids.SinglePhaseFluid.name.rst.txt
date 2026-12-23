@@ -1,0 +1,6 @@
+reservoirflow.fluids.SinglePhaseFluid.name
+==========================================
+
+.. currentmodule:: reservoirflow.fluids
+
+.. autoattribute:: SinglePhaseFluid.name

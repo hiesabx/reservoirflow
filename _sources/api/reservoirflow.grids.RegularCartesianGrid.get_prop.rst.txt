@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.get\_prop
+==================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: RegularCartesianGrid.get_prop

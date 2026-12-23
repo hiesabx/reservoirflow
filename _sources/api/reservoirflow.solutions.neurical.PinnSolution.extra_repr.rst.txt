@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.extra\_repr
+=========================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.extra_repr

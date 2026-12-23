@@ -1,0 +1,6 @@
+reservoirflow.plots.Plot.set\_n\_threads
+========================================
+
+.. currentmodule:: reservoirflow.plots
+
+.. automethod:: Plot.set_n_threads

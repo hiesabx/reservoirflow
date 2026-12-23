@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.early\_stop
+=========================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.early_stop

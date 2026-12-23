@@ -1,0 +1,50 @@
+FvmSolution
+===========
+
+.. currentmodule:: reservoirflow.solutions.numerical
+
+.. autoclass:: FvmSolution
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~FvmSolution.name
+      
+      
+        ~FvmSolution.total_error
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~FvmSolution.check_MB
+      
+      
+        ~FvmSolution.check_MB_nsteps
+      
+      
+        ~FvmSolution.run
+      
+      
+        ~FvmSolution.solve
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

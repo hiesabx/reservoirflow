@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.update\_pressures\_shape
+===========================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: BlackOilModel.update_pressures_shape

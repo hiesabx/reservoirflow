@@ -1,0 +1,6 @@
+reservoirflow.wells.SingleCellWell.set\_s
+=========================================
+
+.. currentmodule:: reservoirflow.wells
+
+.. automethod:: SingleCellWell.set_s

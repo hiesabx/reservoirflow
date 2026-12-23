@@ -1,0 +1,6 @@
+reservoirflow.grids.IrregularCartesianGrid.set\_n\_threads
+==========================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: IrregularCartesianGrid.set_n_threads

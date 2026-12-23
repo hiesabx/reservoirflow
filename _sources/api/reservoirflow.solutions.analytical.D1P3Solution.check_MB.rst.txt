@@ -1,0 +1,6 @@
+reservoirflow.solutions.analytical.D1P3Solution.check\_MB
+=========================================================
+
+.. currentmodule:: reservoirflow.solutions.analytical
+
+.. automethod:: D1P3Solution.check_MB

@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.report
+=========================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: BlackOilModel.report

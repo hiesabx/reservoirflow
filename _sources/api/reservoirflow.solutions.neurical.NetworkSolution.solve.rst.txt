@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.NetworkSolution.solve
+======================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: NetworkSolution.solve

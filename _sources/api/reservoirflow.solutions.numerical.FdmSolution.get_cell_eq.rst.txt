@@ -1,0 +1,6 @@
+reservoirflow.solutions.numerical.FdmSolution.get\_cell\_eq
+===========================================================
+
+.. currentmodule:: reservoirflow.solutions.numerical
+
+.. automethod:: FdmSolution.get_cell_eq

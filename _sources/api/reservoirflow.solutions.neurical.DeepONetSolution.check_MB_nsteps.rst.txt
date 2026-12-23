@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.DeepONetSolution.check\_MB\_nsteps
+===================================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: DeepONetSolution.check_MB_nsteps

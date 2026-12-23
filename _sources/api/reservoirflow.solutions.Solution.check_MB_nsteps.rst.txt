@@ -1,0 +1,6 @@
+reservoirflow.solutions.Solution.check\_MB\_nsteps
+==================================================
+
+.. currentmodule:: reservoirflow.solutions
+
+.. automethod:: Solution.check_MB_nsteps

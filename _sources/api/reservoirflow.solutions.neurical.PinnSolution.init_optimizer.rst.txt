@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.init\_optimizer
+=============================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.init_optimizer

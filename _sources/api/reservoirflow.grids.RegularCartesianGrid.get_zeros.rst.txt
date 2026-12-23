@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.get\_zeros
+===================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: RegularCartesianGrid.get_zeros

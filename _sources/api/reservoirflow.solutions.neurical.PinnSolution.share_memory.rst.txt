@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.share\_memory
+===========================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.share_memory

@@ -1,0 +1,6 @@
+reservoirflow.models.ThermalModel.compile
+=========================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: ThermalModel.compile

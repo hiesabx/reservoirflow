@@ -1,0 +1,6 @@
+reservoirflow.scalers.MinMaxScaler.get\_input\_range
+====================================================
+
+.. currentmodule:: reservoirflow.scalers
+
+.. automethod:: MinMaxScaler.get_input_range

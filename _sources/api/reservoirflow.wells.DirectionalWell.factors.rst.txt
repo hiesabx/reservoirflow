@@ -1,0 +1,6 @@
+reservoirflow.wells.DirectionalWell.factors
+===========================================
+
+.. currentmodule:: reservoirflow.wells
+
+.. autoattribute:: DirectionalWell.factors

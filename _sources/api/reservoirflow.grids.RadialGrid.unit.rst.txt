@@ -1,0 +1,6 @@
+reservoirflow.grids.RadialGrid.unit
+===================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. autoattribute:: RadialGrid.unit

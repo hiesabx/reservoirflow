@@ -1,0 +1,6 @@
+reservoirflow.grids.RadialGrid.report
+=====================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: RadialGrid.report

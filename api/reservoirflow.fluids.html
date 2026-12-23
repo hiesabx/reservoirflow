@@ -1,0 +1,1596 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>fluids &#8212; ReservoirFlow 0.1.0rc2</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=87e54e7c" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=5ff7f2d6" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../_static/documentation_options.js?v=854ce883"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=00435c62"></script>
+    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'api/reservoirflow.fluids';</script>
+    <script>
+        DOCUMENTATION_OPTIONS.theme_version = '0.15.4';
+        DOCUMENTATION_OPTIONS.theme_switcher_json_url = '_static/versions.json';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'dev';
+        DOCUMENTATION_OPTIONS.show_version_warning_banner = false;
+        </script>
+    <link rel="icon" href="../_static/RF_logo.png"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Fluid" href="reservoirflow.fluids.Fluid.html" />
+    <link rel="prev" title="reservoirflow.backends.JAX.transpose" href="reservoirflow.backends.JAX.transpose.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../_static/RF_logo.png" class="logo__image only-light" alt="ReservoirFlow 0.1.0rc2 - Home"/>
+    <script>document.write(`<img src="../_static/RF_logo.png" class="logo__image only-dark" alt="ReservoirFlow 0.1.0rc2 - Home"/>`);</script>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../user_guide/user_guide.html">
+    User Guide
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../research_development/research_development.html">
+    R&D
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../capabilities.html">
+    Capabilities
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="API.html">
+    API
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../community/community.html">
+    Community
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../support_us.html">
+    Support Us
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../about_us.html">
+    About Us
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../release_notes/release_notes.html">
+    Release Notes
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script>
+        </div>
+      
+      
+        <div class="navbar-item">
+<script>
+document.write(`
+  <div class="version-switcher__container dropdown">
+    <button id="pst-version-switcher-button-2"
+      type="button"
+      class="version-switcher__button btn btn-sm dropdown-toggle"
+      data-bs-toggle="dropdown"
+      aria-haspopup="listbox"
+      aria-controls="pst-version-switcher-list-2"
+      aria-label="Version switcher list"
+    >
+      Choose version  <!-- this text may get changed later by javascript -->
+      <span class="caret"></span>
+    </button>
+    <div id="pst-version-switcher-list-2"
+      class="version-switcher__menu dropdown-menu list-group-flush py-0"
+      role="listbox" aria-labelledby="pst-version-switcher-button-2">
+      <!-- dropdown will be populated by javascript on page load -->
+    </div>
+  </div>
+`);
+</script></div>
+      
+        <div class="navbar-item">
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/hiesabx/reservoirflow" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fab fa-github fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.hiesab.com/en/products/reservoirflow/" title="Website" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-link fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Website</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.linkedin.com/company/hiesab/" title="LinkedIn" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fab fa-linkedin-in fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">LinkedIn</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../user_guide/user_guide.html">
+    User Guide
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../research_development/research_development.html">
+    R&D
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../capabilities.html">
+    Capabilities
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="API.html">
+    API
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../community/community.html">
+    Community
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../support_us.html">
+    Support Us
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../about_us.html">
+    About Us
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../release_notes/release_notes.html">
+    Release Notes
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+<script>
+document.write(`
+  <div class="version-switcher__container dropdown">
+    <button id="pst-version-switcher-button-3"
+      type="button"
+      class="version-switcher__button btn btn-sm dropdown-toggle"
+      data-bs-toggle="dropdown"
+      aria-haspopup="listbox"
+      aria-controls="pst-version-switcher-list-3"
+      aria-label="Version switcher list"
+    >
+      Choose version  <!-- this text may get changed later by javascript -->
+      <span class="caret"></span>
+    </button>
+    <div id="pst-version-switcher-list-3"
+      class="version-switcher__menu dropdown-menu list-group-flush py-0"
+      role="listbox" aria-labelledby="pst-version-switcher-button-3">
+      <!-- dropdown will be populated by javascript on page load -->
+    </div>
+  </div>
+`);
+</script></div>
+        
+          <div class="navbar-item">
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/hiesabx/reservoirflow" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fab fa-github fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.hiesab.com/en/products/reservoirflow/" title="Website" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-link fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Website</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.linkedin.com/company/hiesab/" title="LinkedIn" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fab fa-linkedin-in fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">LinkedIn</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
+  <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="reservoirflow.backends.html">backends</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.backends.Backend.html">Backend</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.backends.Backend.ones.html">reservoirflow.backends.Backend.ones</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.backends.Backend.transpose.html">reservoirflow.backends.Backend.transpose</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.backends.NumPy.html">NumPy</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.backends.NumPy.name.html">reservoirflow.backends.NumPy.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.backends.NumPy.ones.html">reservoirflow.backends.NumPy.ones</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.backends.NumPy.transpose.html">reservoirflow.backends.NumPy.transpose</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.backends.PyTorch.html">PyTorch</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.backends.PyTorch.name.html">reservoirflow.backends.PyTorch.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.backends.PyTorch.ones.html">reservoirflow.backends.PyTorch.ones</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.backends.PyTorch.transpose.html">reservoirflow.backends.PyTorch.transpose</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.backends.TensorFlow.html">TensorFlow</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.backends.TensorFlow.name.html">reservoirflow.backends.TensorFlow.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.backends.TensorFlow.ones.html">reservoirflow.backends.TensorFlow.ones</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.backends.TensorFlow.transpose.html">reservoirflow.backends.TensorFlow.transpose</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.backends.JAX.html">JAX</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.backends.JAX.name.html">reservoirflow.backends.JAX.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.backends.JAX.ones.html">reservoirflow.backends.JAX.ones</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.backends.JAX.transpose.html">reservoirflow.backends.JAX.transpose</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="current reference internal" href="#">fluids</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.fluids.Fluid.html">Fluid</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.Fluid.factors.html">reservoirflow.fluids.Fluid.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.Fluid.name.html">reservoirflow.fluids.Fluid.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.Fluid.unit.html">reservoirflow.fluids.Fluid.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.Fluid.units.html">reservoirflow.fluids.Fluid.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.Fluid.allow_synonyms.html">reservoirflow.fluids.Fluid.allow_synonyms</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.Fluid.report.html">reservoirflow.fluids.Fluid.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.Fluid.set_comp.html">reservoirflow.fluids.Fluid.set_comp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.Fluid.set_n_threads.html">reservoirflow.fluids.Fluid.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.Fluid.set_units.html">reservoirflow.fluids.Fluid.set_units</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.fluids.MultiPhaseFluid.html">MultiPhaseFluid</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.MultiPhaseFluid.factors.html">reservoirflow.fluids.MultiPhaseFluid.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.MultiPhaseFluid.name.html">reservoirflow.fluids.MultiPhaseFluid.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.MultiPhaseFluid.unit.html">reservoirflow.fluids.MultiPhaseFluid.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.MultiPhaseFluid.units.html">reservoirflow.fluids.MultiPhaseFluid.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.MultiPhaseFluid.allow_synonyms.html">reservoirflow.fluids.MultiPhaseFluid.allow_synonyms</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.MultiPhaseFluid.report.html">reservoirflow.fluids.MultiPhaseFluid.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.MultiPhaseFluid.set_comp.html">reservoirflow.fluids.MultiPhaseFluid.set_comp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.MultiPhaseFluid.set_n_threads.html">reservoirflow.fluids.MultiPhaseFluid.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.MultiPhaseFluid.set_units.html">reservoirflow.fluids.MultiPhaseFluid.set_units</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.fluids.SinglePhaseFluid.html">SinglePhaseFluid</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.SinglePhaseFluid.factors.html">reservoirflow.fluids.SinglePhaseFluid.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.SinglePhaseFluid.name.html">reservoirflow.fluids.SinglePhaseFluid.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.SinglePhaseFluid.unit.html">reservoirflow.fluids.SinglePhaseFluid.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.SinglePhaseFluid.units.html">reservoirflow.fluids.SinglePhaseFluid.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.SinglePhaseFluid.allow_synonyms.html">reservoirflow.fluids.SinglePhaseFluid.allow_synonyms</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.SinglePhaseFluid.report.html">reservoirflow.fluids.SinglePhaseFluid.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.SinglePhaseFluid.set_B.html">reservoirflow.fluids.SinglePhaseFluid.set_B</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.SinglePhaseFluid.set_comp.html">reservoirflow.fluids.SinglePhaseFluid.set_comp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.SinglePhaseFluid.set_mu.html">reservoirflow.fluids.SinglePhaseFluid.set_mu</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.SinglePhaseFluid.set_n_threads.html">reservoirflow.fluids.SinglePhaseFluid.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.SinglePhaseFluid.set_props.html">reservoirflow.fluids.SinglePhaseFluid.set_props</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.SinglePhaseFluid.set_rho.html">reservoirflow.fluids.SinglePhaseFluid.set_rho</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.SinglePhaseFluid.set_units.html">reservoirflow.fluids.SinglePhaseFluid.set_units</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.fluids.ThreePhaseFluid.html">ThreePhaseFluid</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.ThreePhaseFluid.factors.html">reservoirflow.fluids.ThreePhaseFluid.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.ThreePhaseFluid.name.html">reservoirflow.fluids.ThreePhaseFluid.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.ThreePhaseFluid.unit.html">reservoirflow.fluids.ThreePhaseFluid.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.ThreePhaseFluid.units.html">reservoirflow.fluids.ThreePhaseFluid.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.ThreePhaseFluid.allow_synonyms.html">reservoirflow.fluids.ThreePhaseFluid.allow_synonyms</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.ThreePhaseFluid.report.html">reservoirflow.fluids.ThreePhaseFluid.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.ThreePhaseFluid.set_comp.html">reservoirflow.fluids.ThreePhaseFluid.set_comp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.ThreePhaseFluid.set_n_threads.html">reservoirflow.fluids.ThreePhaseFluid.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.ThreePhaseFluid.set_units.html">reservoirflow.fluids.ThreePhaseFluid.set_units</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.fluids.TwoPhaseFluid.html">TwoPhaseFluid</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.TwoPhaseFluid.factors.html">reservoirflow.fluids.TwoPhaseFluid.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.TwoPhaseFluid.name.html">reservoirflow.fluids.TwoPhaseFluid.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.TwoPhaseFluid.unit.html">reservoirflow.fluids.TwoPhaseFluid.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.TwoPhaseFluid.units.html">reservoirflow.fluids.TwoPhaseFluid.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.TwoPhaseFluid.allow_synonyms.html">reservoirflow.fluids.TwoPhaseFluid.allow_synonyms</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.TwoPhaseFluid.report.html">reservoirflow.fluids.TwoPhaseFluid.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.TwoPhaseFluid.set_comp.html">reservoirflow.fluids.TwoPhaseFluid.set_comp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.TwoPhaseFluid.set_n_threads.html">reservoirflow.fluids.TwoPhaseFluid.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.fluids.TwoPhaseFluid.set_units.html">reservoirflow.fluids.TwoPhaseFluid.set_units</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="reservoirflow.grids.html">grids</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.grids.Grid.html">Grid</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.Grid.factors.html">reservoirflow.grids.Grid.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.Grid.name.html">reservoirflow.grids.Grid.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.Grid.unit.html">reservoirflow.grids.Grid.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.Grid.units.html">reservoirflow.grids.Grid.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.Grid.allow_synonyms.html">reservoirflow.grids.Grid.allow_synonyms</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.Grid.report.html">reservoirflow.grids.Grid.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.Grid.set_comp.html">reservoirflow.grids.Grid.set_comp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.Grid.set_n_threads.html">reservoirflow.grids.Grid.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.Grid.set_units.html">reservoirflow.grids.Grid.set_units</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.grids.IrregularCartesianGrid.html">IrregularCartesianGrid</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.IrregularCartesianGrid.factors.html">reservoirflow.grids.IrregularCartesianGrid.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.IrregularCartesianGrid.name.html">reservoirflow.grids.IrregularCartesianGrid.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.IrregularCartesianGrid.unit.html">reservoirflow.grids.IrregularCartesianGrid.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.IrregularCartesianGrid.units.html">reservoirflow.grids.IrregularCartesianGrid.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.IrregularCartesianGrid.allow_synonyms.html">reservoirflow.grids.IrregularCartesianGrid.allow_synonyms</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.IrregularCartesianGrid.report.html">reservoirflow.grids.IrregularCartesianGrid.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.IrregularCartesianGrid.set_comp.html">reservoirflow.grids.IrregularCartesianGrid.set_comp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.IrregularCartesianGrid.set_n_threads.html">reservoirflow.grids.IrregularCartesianGrid.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.IrregularCartesianGrid.set_units.html">reservoirflow.grids.IrregularCartesianGrid.set_units</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.grids.RadialGrid.html">RadialGrid</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RadialGrid.factors.html">reservoirflow.grids.RadialGrid.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RadialGrid.name.html">reservoirflow.grids.RadialGrid.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RadialGrid.unit.html">reservoirflow.grids.RadialGrid.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RadialGrid.units.html">reservoirflow.grids.RadialGrid.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RadialGrid.allow_synonyms.html">reservoirflow.grids.RadialGrid.allow_synonyms</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RadialGrid.report.html">reservoirflow.grids.RadialGrid.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RadialGrid.set_comp.html">reservoirflow.grids.RadialGrid.set_comp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RadialGrid.set_n_threads.html">reservoirflow.grids.RadialGrid.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RadialGrid.set_units.html">reservoirflow.grids.RadialGrid.set_units</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.html">RegularCartesianGrid</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.factors.html">reservoirflow.grids.RegularCartesianGrid.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.is_anisotropic.html">reservoirflow.grids.RegularCartesianGrid.is_anisotropic</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.is_heterogeneous.html">reservoirflow.grids.RegularCartesianGrid.is_heterogeneous</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.is_homogeneous.html">reservoirflow.grids.RegularCartesianGrid.is_homogeneous</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.is_irregular.html">reservoirflow.grids.RegularCartesianGrid.is_irregular</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.is_isotropic.html">reservoirflow.grids.RegularCartesianGrid.is_isotropic</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.is_regular.html">reservoirflow.grids.RegularCartesianGrid.is_regular</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.name.html">reservoirflow.grids.RegularCartesianGrid.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.unit.html">reservoirflow.grids.RegularCartesianGrid.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.units.html">reservoirflow.grids.RegularCartesianGrid.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.allow_synonyms.html">reservoirflow.grids.RegularCartesianGrid.allow_synonyms</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.extract_boundaries.html">reservoirflow.grids.RegularCartesianGrid.extract_boundaries</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_D.html">reservoirflow.grids.RegularCartesianGrid.get_D</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_Vt.html">reservoirflow.grids.RegularCartesianGrid.get_Vt</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_boundaries.html">reservoirflow.grids.RegularCartesianGrid.get_boundaries</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_A.html">reservoirflow.grids.RegularCartesianGrid.get_cell_A</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_Ax.html">reservoirflow.grids.RegularCartesianGrid.get_cell_Ax</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_Ay.html">reservoirflow.grids.RegularCartesianGrid.get_cell_Ay</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_Az.html">reservoirflow.grids.RegularCartesianGrid.get_cell_Az</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_G.html">reservoirflow.grids.RegularCartesianGrid.get_cell_G</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_V.html">reservoirflow.grids.RegularCartesianGrid.get_cell_V</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_boundaries.html">reservoirflow.grids.RegularCartesianGrid.get_cell_boundaries</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_center.html">reservoirflow.grids.RegularCartesianGrid.get_cell_center</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_coords.html">reservoirflow.grids.RegularCartesianGrid.get_cell_coords</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_d.html">reservoirflow.grids.RegularCartesianGrid.get_cell_d</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_dx.html">reservoirflow.grids.RegularCartesianGrid.get_cell_dx</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_dy.html">reservoirflow.grids.RegularCartesianGrid.get_cell_dy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_dz.html">reservoirflow.grids.RegularCartesianGrid.get_cell_dz</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_icoords.html">reservoirflow.grids.RegularCartesianGrid.get_cell_icoords</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_id.html">reservoirflow.grids.RegularCartesianGrid.get_cell_id</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_k.html">reservoirflow.grids.RegularCartesianGrid.get_cell_k</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_kx.html">reservoirflow.grids.RegularCartesianGrid.get_cell_kx</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_ky.html">reservoirflow.grids.RegularCartesianGrid.get_cell_ky</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_kz.html">reservoirflow.grids.RegularCartesianGrid.get_cell_kz</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cell_neighbors.html">reservoirflow.grids.RegularCartesianGrid.get_cell_neighbors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_A.html">reservoirflow.grids.RegularCartesianGrid.get_cells_A</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_Ax.html">reservoirflow.grids.RegularCartesianGrid.get_cells_Ax</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_Ay.html">reservoirflow.grids.RegularCartesianGrid.get_cells_Ay</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_Az.html">reservoirflow.grids.RegularCartesianGrid.get_cells_Az</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_G.html">reservoirflow.grids.RegularCartesianGrid.get_cells_G</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_G_diag_1.html">reservoirflow.grids.RegularCartesianGrid.get_cells_G_diag_1</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_G_diag_2.html">reservoirflow.grids.RegularCartesianGrid.get_cells_G_diag_2</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_G_diag_3.html">reservoirflow.grids.RegularCartesianGrid.get_cells_G_diag_3</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_V.html">reservoirflow.grids.RegularCartesianGrid.get_cells_V</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_center.html">reservoirflow.grids.RegularCartesianGrid.get_cells_center</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_coords.html">reservoirflow.grids.RegularCartesianGrid.get_cells_coords</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_d.html">reservoirflow.grids.RegularCartesianGrid.get_cells_d</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_dx.html">reservoirflow.grids.RegularCartesianGrid.get_cells_dx</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_dy.html">reservoirflow.grids.RegularCartesianGrid.get_cells_dy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_dz.html">reservoirflow.grids.RegularCartesianGrid.get_cells_dz</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_i.html">reservoirflow.grids.RegularCartesianGrid.get_cells_i</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_icoords.html">reservoirflow.grids.RegularCartesianGrid.get_cells_icoords</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_id.html">reservoirflow.grids.RegularCartesianGrid.get_cells_id</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_cells_k.html">reservoirflow.grids.RegularCartesianGrid.get_cells_k</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_corners.html">reservoirflow.grids.RegularCartesianGrid.get_corners</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_fdir.html">reservoirflow.grids.RegularCartesianGrid.get_fdir</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_fshape.html">reservoirflow.grids.RegularCartesianGrid.get_fshape</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_n.html">reservoirflow.grids.RegularCartesianGrid.get_n</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_n_max.html">reservoirflow.grids.RegularCartesianGrid.get_n_max</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_ones.html">reservoirflow.grids.RegularCartesianGrid.get_ones</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_order.html">reservoirflow.grids.RegularCartesianGrid.get_order</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_prop.html">reservoirflow.grids.RegularCartesianGrid.get_prop</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_pyvista_grid.html">reservoirflow.grids.RegularCartesianGrid.get_pyvista_grid</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_shape.html">reservoirflow.grids.RegularCartesianGrid.get_shape</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.get_zeros.html">reservoirflow.grids.RegularCartesianGrid.get_zeros</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.remove_boundaries.html">reservoirflow.grids.RegularCartesianGrid.remove_boundaries</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.report.html">reservoirflow.grids.RegularCartesianGrid.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.set_cell_value.html">reservoirflow.grids.RegularCartesianGrid.set_cell_value</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.set_comp.html">reservoirflow.grids.RegularCartesianGrid.set_comp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.set_n_threads.html">reservoirflow.grids.RegularCartesianGrid.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.set_prop.html">reservoirflow.grids.RegularCartesianGrid.set_prop</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.set_props.html">reservoirflow.grids.RegularCartesianGrid.set_props</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.set_units.html">reservoirflow.grids.RegularCartesianGrid.set_units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.grids.RegularCartesianGrid.show.html">reservoirflow.grids.RegularCartesianGrid.show</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="reservoirflow.models.html">models</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.models.BlackOilModel.html">BlackOilModel</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.factors.html">reservoirflow.models.BlackOilModel.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.name.html">reservoirflow.models.BlackOilModel.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.unit.html">reservoirflow.models.BlackOilModel.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.units.html">reservoirflow.models.BlackOilModel.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.allow_synonyms.html">reservoirflow.models.BlackOilModel.allow_synonyms</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.calc_b_term.html">reservoirflow.models.BlackOilModel.calc_b_term</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.clear_solutions.html">reservoirflow.models.BlackOilModel.clear_solutions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.compile.html">reservoirflow.models.BlackOilModel.compile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.copy.html">reservoirflow.models.BlackOilModel.copy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_X.html">reservoirflow.models.BlackOilModel.get_X</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_alpha.html">reservoirflow.models.BlackOilModel.get_alpha</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_cell_trans.html">reservoirflow.models.BlackOilModel.get_cell_trans</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_cells_trans.html">reservoirflow.models.BlackOilModel.get_cells_trans</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_cells_trans_diag.html">reservoirflow.models.BlackOilModel.get_cells_trans_diag</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_centers.html">reservoirflow.models.BlackOilModel.get_centers</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_data.html">reservoirflow.models.BlackOilModel.get_data</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_df.html">reservoirflow.models.BlackOilModel.get_df</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_domain.html">reservoirflow.models.BlackOilModel.get_domain</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_factors.html">reservoirflow.models.BlackOilModel.get_factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_init_arrays.html">reservoirflow.models.BlackOilModel.get_init_arrays</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_scalers.html">reservoirflow.models.BlackOilModel.get_scalers</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_shape.html">reservoirflow.models.BlackOilModel.get_shape</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_solution.html">reservoirflow.models.BlackOilModel.get_solution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_solutions.html">reservoirflow.models.BlackOilModel.get_solutions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_time.html">reservoirflow.models.BlackOilModel.get_time</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.get_values.html">reservoirflow.models.BlackOilModel.get_values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.plot.html">reservoirflow.models.BlackOilModel.plot</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.plot_solution.html">reservoirflow.models.BlackOilModel.plot_solution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.plot_solutions.html">reservoirflow.models.BlackOilModel.plot_solutions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.print_solutions.html">reservoirflow.models.BlackOilModel.print_solutions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.report.html">reservoirflow.models.BlackOilModel.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.run.html">reservoirflow.models.BlackOilModel.run</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.save_gif.html">reservoirflow.models.BlackOilModel.save_gif</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.set_all_boundaries.html">reservoirflow.models.BlackOilModel.set_all_boundaries</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.set_boundaries.html">reservoirflow.models.BlackOilModel.set_boundaries</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.set_boundary.html">reservoirflow.models.BlackOilModel.set_boundary</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.set_comp.html">reservoirflow.models.BlackOilModel.set_comp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.set_n_threads.html">reservoirflow.models.BlackOilModel.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.set_scalers.html">reservoirflow.models.BlackOilModel.set_scalers</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.set_solution.html">reservoirflow.models.BlackOilModel.set_solution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.set_units.html">reservoirflow.models.BlackOilModel.set_units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.set_well.html">reservoirflow.models.BlackOilModel.set_well</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.show.html">reservoirflow.models.BlackOilModel.show</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.solve.html">reservoirflow.models.BlackOilModel.solve</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.update_boundaries_rates.html">reservoirflow.models.BlackOilModel.update_boundaries_rates</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.update_boundaries_rates_nsteps.html">reservoirflow.models.BlackOilModel.update_boundaries_rates_nsteps</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.update_pressures_shape.html">reservoirflow.models.BlackOilModel.update_pressures_shape</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.update_rates_shape.html">reservoirflow.models.BlackOilModel.update_rates_shape</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.update_scalers.html">reservoirflow.models.BlackOilModel.update_scalers</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.BlackOilModel.update_shapes.html">reservoirflow.models.BlackOilModel.update_shapes</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.models.CompositionalModel.html">CompositionalModel</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.factors.html">reservoirflow.models.CompositionalModel.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.name.html">reservoirflow.models.CompositionalModel.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.unit.html">reservoirflow.models.CompositionalModel.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.units.html">reservoirflow.models.CompositionalModel.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.allow_synonyms.html">reservoirflow.models.CompositionalModel.allow_synonyms</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.clear_solutions.html">reservoirflow.models.CompositionalModel.clear_solutions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.compile.html">reservoirflow.models.CompositionalModel.compile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.get_solution.html">reservoirflow.models.CompositionalModel.get_solution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.get_solutions.html">reservoirflow.models.CompositionalModel.get_solutions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.print_solutions.html">reservoirflow.models.CompositionalModel.print_solutions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.report.html">reservoirflow.models.CompositionalModel.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.run.html">reservoirflow.models.CompositionalModel.run</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.set_comp.html">reservoirflow.models.CompositionalModel.set_comp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.set_n_threads.html">reservoirflow.models.CompositionalModel.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.set_solution.html">reservoirflow.models.CompositionalModel.set_solution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.set_units.html">reservoirflow.models.CompositionalModel.set_units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.CompositionalModel.solve.html">reservoirflow.models.CompositionalModel.solve</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.models.Model.html">Model</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.factors.html">reservoirflow.models.Model.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.name.html">reservoirflow.models.Model.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.unit.html">reservoirflow.models.Model.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.units.html">reservoirflow.models.Model.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.allow_synonyms.html">reservoirflow.models.Model.allow_synonyms</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.clear_solutions.html">reservoirflow.models.Model.clear_solutions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.compile.html">reservoirflow.models.Model.compile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.get_solution.html">reservoirflow.models.Model.get_solution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.get_solutions.html">reservoirflow.models.Model.get_solutions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.print_solutions.html">reservoirflow.models.Model.print_solutions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.report.html">reservoirflow.models.Model.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.run.html">reservoirflow.models.Model.run</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.set_comp.html">reservoirflow.models.Model.set_comp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.set_n_threads.html">reservoirflow.models.Model.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.set_solution.html">reservoirflow.models.Model.set_solution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.set_units.html">reservoirflow.models.Model.set_units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.Model.solve.html">reservoirflow.models.Model.solve</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.models.ThermalModel.html">ThermalModel</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.factors.html">reservoirflow.models.ThermalModel.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.name.html">reservoirflow.models.ThermalModel.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.unit.html">reservoirflow.models.ThermalModel.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.units.html">reservoirflow.models.ThermalModel.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.allow_synonyms.html">reservoirflow.models.ThermalModel.allow_synonyms</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.clear_solutions.html">reservoirflow.models.ThermalModel.clear_solutions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.compile.html">reservoirflow.models.ThermalModel.compile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.get_solution.html">reservoirflow.models.ThermalModel.get_solution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.get_solutions.html">reservoirflow.models.ThermalModel.get_solutions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.print_solutions.html">reservoirflow.models.ThermalModel.print_solutions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.report.html">reservoirflow.models.ThermalModel.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.run.html">reservoirflow.models.ThermalModel.run</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.set_comp.html">reservoirflow.models.ThermalModel.set_comp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.set_n_threads.html">reservoirflow.models.ThermalModel.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.set_solution.html">reservoirflow.models.ThermalModel.set_solution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.set_units.html">reservoirflow.models.ThermalModel.set_units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.models.ThermalModel.solve.html">reservoirflow.models.ThermalModel.solve</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="reservoirflow.plots.html">plots</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.plots.Plot.html">Plot</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot.factors.html">reservoirflow.plots.Plot.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot.name.html">reservoirflow.plots.Plot.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot.unit.html">reservoirflow.plots.Plot.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot.units.html">reservoirflow.plots.Plot.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot.add.html">reservoirflow.plots.Plot.add</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot.report.html">reservoirflow.plots.Plot.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot.set_n_threads.html">reservoirflow.plots.Plot.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot.set_units.html">reservoirflow.plots.Plot.set_units</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.plots.Plot1D.html">Plot1D</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot1D.factors.html">reservoirflow.plots.Plot1D.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot1D.name.html">reservoirflow.plots.Plot1D.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot1D.unit.html">reservoirflow.plots.Plot1D.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot1D.units.html">reservoirflow.plots.Plot1D.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot1D.add.html">reservoirflow.plots.Plot1D.add</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot1D.plot.html">reservoirflow.plots.Plot1D.plot</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot1D.report.html">reservoirflow.plots.Plot1D.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot1D.set_n_threads.html">reservoirflow.plots.Plot1D.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot1D.set_units.html">reservoirflow.plots.Plot1D.set_units</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.plots.Plot2D.html">Plot2D</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot2D.factors.html">reservoirflow.plots.Plot2D.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot2D.name.html">reservoirflow.plots.Plot2D.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot2D.unit.html">reservoirflow.plots.Plot2D.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot2D.units.html">reservoirflow.plots.Plot2D.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot2D.add.html">reservoirflow.plots.Plot2D.add</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot2D.plot.html">reservoirflow.plots.Plot2D.plot</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot2D.report.html">reservoirflow.plots.Plot2D.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot2D.set_n_threads.html">reservoirflow.plots.Plot2D.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Plot2D.set_units.html">reservoirflow.plots.Plot2D.set_units</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.plots.Contour1D.html">Contour1D</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Contour1D.factors.html">reservoirflow.plots.Contour1D.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Contour1D.name.html">reservoirflow.plots.Contour1D.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Contour1D.unit.html">reservoirflow.plots.Contour1D.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Contour1D.units.html">reservoirflow.plots.Contour1D.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Contour1D.add.html">reservoirflow.plots.Contour1D.add</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Contour1D.plot.html">reservoirflow.plots.Contour1D.plot</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Contour1D.plot_case.html">reservoirflow.plots.Contour1D.plot_case</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Contour1D.report.html">reservoirflow.plots.Contour1D.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Contour1D.set_n_threads.html">reservoirflow.plots.Contour1D.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.plots.Contour1D.set_units.html">reservoirflow.plots.Contour1D.set_units</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="reservoirflow.scalers.html">scalers</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.scalers.Scaler.html">Scaler</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.Scaler.name.html">reservoirflow.scalers.Scaler.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.Scaler.fit.html">reservoirflow.scalers.Scaler.fit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.Scaler.fit_transform.html">reservoirflow.scalers.Scaler.fit_transform</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.Scaler.get_factors.html">reservoirflow.scalers.Scaler.get_factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.Scaler.inverse_transform.html">reservoirflow.scalers.Scaler.inverse_transform</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.Scaler.set_input_range.html">reservoirflow.scalers.Scaler.set_input_range</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.Scaler.set_output_range.html">reservoirflow.scalers.Scaler.set_output_range</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.Scaler.transform.html">reservoirflow.scalers.Scaler.transform</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.scalers.DummyScaler.html">DummyScaler</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.DummyScaler.name.html">reservoirflow.scalers.DummyScaler.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.DummyScaler.fit.html">reservoirflow.scalers.DummyScaler.fit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.DummyScaler.fit_transform.html">reservoirflow.scalers.DummyScaler.fit_transform</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.DummyScaler.get_factors.html">reservoirflow.scalers.DummyScaler.get_factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.DummyScaler.inverse_transform.html">reservoirflow.scalers.DummyScaler.inverse_transform</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.DummyScaler.set_input_range.html">reservoirflow.scalers.DummyScaler.set_input_range</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.DummyScaler.set_output_range.html">reservoirflow.scalers.DummyScaler.set_output_range</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.DummyScaler.transform.html">reservoirflow.scalers.DummyScaler.transform</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.scalers.MinMaxScaler.html">MinMaxScaler</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.MinMaxScaler.input_range.html">reservoirflow.scalers.MinMaxScaler.input_range</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.MinMaxScaler.name.html">reservoirflow.scalers.MinMaxScaler.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.MinMaxScaler.output_range.html">reservoirflow.scalers.MinMaxScaler.output_range</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.MinMaxScaler.fit.html">reservoirflow.scalers.MinMaxScaler.fit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.MinMaxScaler.fit_transform.html">reservoirflow.scalers.MinMaxScaler.fit_transform</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.MinMaxScaler.get_factors.html">reservoirflow.scalers.MinMaxScaler.get_factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.MinMaxScaler.get_input_range.html">reservoirflow.scalers.MinMaxScaler.get_input_range</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.MinMaxScaler.get_output_range.html">reservoirflow.scalers.MinMaxScaler.get_output_range</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.MinMaxScaler.inverse_transform.html">reservoirflow.scalers.MinMaxScaler.inverse_transform</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.MinMaxScaler.set_input_range.html">reservoirflow.scalers.MinMaxScaler.set_input_range</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.MinMaxScaler.set_output_range.html">reservoirflow.scalers.MinMaxScaler.set_output_range</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.MinMaxScaler.transform.html">reservoirflow.scalers.MinMaxScaler.transform</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.scalers.LogMinMaxScaler.html">LogMinMaxScaler</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.LogMinMaxScaler.name.html">reservoirflow.scalers.LogMinMaxScaler.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.LogMinMaxScaler.fit.html">reservoirflow.scalers.LogMinMaxScaler.fit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.LogMinMaxScaler.fit_transform.html">reservoirflow.scalers.LogMinMaxScaler.fit_transform</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.LogMinMaxScaler.get_factors.html">reservoirflow.scalers.LogMinMaxScaler.get_factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.LogMinMaxScaler.inverse_transform.html">reservoirflow.scalers.LogMinMaxScaler.inverse_transform</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.LogMinMaxScaler.set_input_range.html">reservoirflow.scalers.LogMinMaxScaler.set_input_range</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.LogMinMaxScaler.set_output_range.html">reservoirflow.scalers.LogMinMaxScaler.set_output_range</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.scalers.LogMinMaxScaler.transform.html">reservoirflow.scalers.LogMinMaxScaler.transform</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="reservoirflow.solutions.html">solutions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="reservoirflow.solutions.Compiler.html">Compiler</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.solutions.Solution.html">Solution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.solutions.Solution.total_error.html">reservoirflow.solutions.Solution.total_error</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.solutions.Solution.check_MB.html">reservoirflow.solutions.Solution.check_MB</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.solutions.Solution.check_MB_nsteps.html">reservoirflow.solutions.Solution.check_MB_nsteps</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.solutions.Solution.run.html">reservoirflow.solutions.Solution.run</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.solutions.Solution.solve.html">reservoirflow.solutions.Solution.solve</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.solutions.analytical.html">analytical</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3 has-children"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P1Solution.html">D1P1Solution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P1Solution.name.html">reservoirflow.solutions.analytical.D1P1Solution.name</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P1Solution.total_error.html">reservoirflow.solutions.analytical.D1P1Solution.total_error</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P1Solution.check_MB.html">reservoirflow.solutions.analytical.D1P1Solution.check_MB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P1Solution.check_MB_nsteps.html">reservoirflow.solutions.analytical.D1P1Solution.check_MB_nsteps</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P1Solution.run.html">reservoirflow.solutions.analytical.D1P1Solution.run</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P1Solution.solve.html">reservoirflow.solutions.analytical.D1P1Solution.solve</a></li>
+</ul>
+</details></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P2Solution.html">D1P2Solution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P2Solution.name.html">reservoirflow.solutions.analytical.D1P2Solution.name</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P2Solution.total_error.html">reservoirflow.solutions.analytical.D1P2Solution.total_error</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P2Solution.check_MB.html">reservoirflow.solutions.analytical.D1P2Solution.check_MB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P2Solution.check_MB_nsteps.html">reservoirflow.solutions.analytical.D1P2Solution.check_MB_nsteps</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P2Solution.run.html">reservoirflow.solutions.analytical.D1P2Solution.run</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P2Solution.solve.html">reservoirflow.solutions.analytical.D1P2Solution.solve</a></li>
+</ul>
+</details></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P3Solution.html">D1P3Solution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P3Solution.name.html">reservoirflow.solutions.analytical.D1P3Solution.name</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P3Solution.total_error.html">reservoirflow.solutions.analytical.D1P3Solution.total_error</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P3Solution.check_MB.html">reservoirflow.solutions.analytical.D1P3Solution.check_MB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P3Solution.check_MB_nsteps.html">reservoirflow.solutions.analytical.D1P3Solution.check_MB_nsteps</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P3Solution.run.html">reservoirflow.solutions.analytical.D1P3Solution.run</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D1P3Solution.solve.html">reservoirflow.solutions.analytical.D1P3Solution.solve</a></li>
+</ul>
+</details></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P1Solution.html">D2P1Solution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P1Solution.name.html">reservoirflow.solutions.analytical.D2P1Solution.name</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P1Solution.total_error.html">reservoirflow.solutions.analytical.D2P1Solution.total_error</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P1Solution.check_MB.html">reservoirflow.solutions.analytical.D2P1Solution.check_MB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P1Solution.check_MB_nsteps.html">reservoirflow.solutions.analytical.D2P1Solution.check_MB_nsteps</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P1Solution.run.html">reservoirflow.solutions.analytical.D2P1Solution.run</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P1Solution.solve.html">reservoirflow.solutions.analytical.D2P1Solution.solve</a></li>
+</ul>
+</details></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P2Solution.html">D2P2Solution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P2Solution.name.html">reservoirflow.solutions.analytical.D2P2Solution.name</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P2Solution.total_error.html">reservoirflow.solutions.analytical.D2P2Solution.total_error</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P2Solution.check_MB.html">reservoirflow.solutions.analytical.D2P2Solution.check_MB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P2Solution.check_MB_nsteps.html">reservoirflow.solutions.analytical.D2P2Solution.check_MB_nsteps</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P2Solution.run.html">reservoirflow.solutions.analytical.D2P2Solution.run</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P2Solution.solve.html">reservoirflow.solutions.analytical.D2P2Solution.solve</a></li>
+</ul>
+</details></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P3Solution.html">D2P3Solution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P3Solution.name.html">reservoirflow.solutions.analytical.D2P3Solution.name</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P3Solution.total_error.html">reservoirflow.solutions.analytical.D2P3Solution.total_error</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P3Solution.check_MB.html">reservoirflow.solutions.analytical.D2P3Solution.check_MB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P3Solution.check_MB_nsteps.html">reservoirflow.solutions.analytical.D2P3Solution.check_MB_nsteps</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P3Solution.run.html">reservoirflow.solutions.analytical.D2P3Solution.run</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D2P3Solution.solve.html">reservoirflow.solutions.analytical.D2P3Solution.solve</a></li>
+</ul>
+</details></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P1Solution.html">D3P1Solution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P1Solution.name.html">reservoirflow.solutions.analytical.D3P1Solution.name</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P1Solution.total_error.html">reservoirflow.solutions.analytical.D3P1Solution.total_error</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P1Solution.check_MB.html">reservoirflow.solutions.analytical.D3P1Solution.check_MB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P1Solution.check_MB_nsteps.html">reservoirflow.solutions.analytical.D3P1Solution.check_MB_nsteps</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P1Solution.run.html">reservoirflow.solutions.analytical.D3P1Solution.run</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P1Solution.solve.html">reservoirflow.solutions.analytical.D3P1Solution.solve</a></li>
+</ul>
+</details></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P2Solution.html">D3P2Solution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P2Solution.name.html">reservoirflow.solutions.analytical.D3P2Solution.name</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P2Solution.total_error.html">reservoirflow.solutions.analytical.D3P2Solution.total_error</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P2Solution.check_MB.html">reservoirflow.solutions.analytical.D3P2Solution.check_MB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P2Solution.check_MB_nsteps.html">reservoirflow.solutions.analytical.D3P2Solution.check_MB_nsteps</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P2Solution.run.html">reservoirflow.solutions.analytical.D3P2Solution.run</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P2Solution.solve.html">reservoirflow.solutions.analytical.D3P2Solution.solve</a></li>
+</ul>
+</details></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P3Solution.html">D3P3Solution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P3Solution.name.html">reservoirflow.solutions.analytical.D3P3Solution.name</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P3Solution.total_error.html">reservoirflow.solutions.analytical.D3P3Solution.total_error</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P3Solution.check_MB.html">reservoirflow.solutions.analytical.D3P3Solution.check_MB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P3Solution.check_MB_nsteps.html">reservoirflow.solutions.analytical.D3P3Solution.check_MB_nsteps</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P3Solution.run.html">reservoirflow.solutions.analytical.D3P3Solution.run</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.analytical.D3P3Solution.solve.html">reservoirflow.solutions.analytical.D3P3Solution.solve</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.solutions.neurical.html">neurical</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3 has-children"><a class="reference internal" href="reservoirflow.solutions.neurical.DeepONetSolution.html">DeepONetSolution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.DeepONetSolution.name.html">reservoirflow.solutions.neurical.DeepONetSolution.name</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.DeepONetSolution.total_error.html">reservoirflow.solutions.neurical.DeepONetSolution.total_error</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.DeepONetSolution.add.html">reservoirflow.solutions.neurical.DeepONetSolution.add</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.DeepONetSolution.check_MB.html">reservoirflow.solutions.neurical.DeepONetSolution.check_MB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.DeepONetSolution.check_MB_nsteps.html">reservoirflow.solutions.neurical.DeepONetSolution.check_MB_nsteps</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.DeepONetSolution.run.html">reservoirflow.solutions.neurical.DeepONetSolution.run</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.DeepONetSolution.solve.html">reservoirflow.solutions.neurical.DeepONetSolution.solve</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.DeepONetSolution.train.html">reservoirflow.solutions.neurical.DeepONetSolution.train</a></li>
+</ul>
+</details></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="reservoirflow.solutions.neurical.NetworkSolution.html">NetworkSolution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.NetworkSolution.name.html">reservoirflow.solutions.neurical.NetworkSolution.name</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.NetworkSolution.total_error.html">reservoirflow.solutions.neurical.NetworkSolution.total_error</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.NetworkSolution.add.html">reservoirflow.solutions.neurical.NetworkSolution.add</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.NetworkSolution.check_MB.html">reservoirflow.solutions.neurical.NetworkSolution.check_MB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.NetworkSolution.check_MB_nsteps.html">reservoirflow.solutions.neurical.NetworkSolution.check_MB_nsteps</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.NetworkSolution.run.html">reservoirflow.solutions.neurical.NetworkSolution.run</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.NetworkSolution.solve.html">reservoirflow.solutions.neurical.NetworkSolution.solve</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.NetworkSolution.train.html">reservoirflow.solutions.neurical.NetworkSolution.train</a></li>
+</ul>
+</details></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.html">PinnSolution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.T_destination.html">reservoirflow.solutions.neurical.PinnSolution.T_destination</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.call_super_init.html">reservoirflow.solutions.neurical.PinnSolution.call_super_init</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.dump_patches.html">reservoirflow.solutions.neurical.PinnSolution.dump_patches</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.name.html">reservoirflow.solutions.neurical.PinnSolution.name</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.total_error.html">reservoirflow.solutions.neurical.PinnSolution.total_error</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.add.html">reservoirflow.solutions.neurical.PinnSolution.add</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.add_module.html">reservoirflow.solutions.neurical.PinnSolution.add_module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.apply.html">reservoirflow.solutions.neurical.PinnSolution.apply</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.as_tensor.html">reservoirflow.solutions.neurical.PinnSolution.as_tensor</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.assert_data.html">reservoirflow.solutions.neurical.PinnSolution.assert_data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.bfloat16.html">reservoirflow.solutions.neurical.PinnSolution.bfloat16</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.buffers.html">reservoirflow.solutions.neurical.PinnSolution.buffers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.check_MB.html">reservoirflow.solutions.neurical.PinnSolution.check_MB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.check_MB_nsteps.html">reservoirflow.solutions.neurical.PinnSolution.check_MB_nsteps</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.children.html">reservoirflow.solutions.neurical.PinnSolution.children</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.closure.html">reservoirflow.solutions.neurical.PinnSolution.closure</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.compile.html">reservoirflow.solutions.neurical.PinnSolution.compile</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.cpu.html">reservoirflow.solutions.neurical.PinnSolution.cpu</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.cuda.html">reservoirflow.solutions.neurical.PinnSolution.cuda</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.double.html">reservoirflow.solutions.neurical.PinnSolution.double</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.early_stop.html">reservoirflow.solutions.neurical.PinnSolution.early_stop</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.eval.html">reservoirflow.solutions.neurical.PinnSolution.eval</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.extra_repr.html">reservoirflow.solutions.neurical.PinnSolution.extra_repr</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.fit.html">reservoirflow.solutions.neurical.PinnSolution.fit</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.float.html">reservoirflow.solutions.neurical.PinnSolution.float</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.forward.html">reservoirflow.solutions.neurical.PinnSolution.forward</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.generate_data.html">reservoirflow.solutions.neurical.PinnSolution.generate_data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.get_buffer.html">reservoirflow.solutions.neurical.PinnSolution.get_buffer</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.get_extra_state.html">reservoirflow.solutions.neurical.PinnSolution.get_extra_state</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.get_network.html">reservoirflow.solutions.neurical.PinnSolution.get_network</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.get_parameter.html">reservoirflow.solutions.neurical.PinnSolution.get_parameter</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.get_submodule.html">reservoirflow.solutions.neurical.PinnSolution.get_submodule</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.gradient.html">reservoirflow.solutions.neurical.PinnSolution.gradient</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.half.html">reservoirflow.solutions.neurical.PinnSolution.half</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.init_optimizer.html">reservoirflow.solutions.neurical.PinnSolution.init_optimizer</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.ipu.html">reservoirflow.solutions.neurical.PinnSolution.ipu</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.load_state_dict.html">reservoirflow.solutions.neurical.PinnSolution.load_state_dict</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.loss.html">reservoirflow.solutions.neurical.PinnSolution.loss</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.loss_r.html">reservoirflow.solutions.neurical.PinnSolution.loss_r</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.loss_y.html">reservoirflow.solutions.neurical.PinnSolution.loss_y</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.loss_y_value.html">reservoirflow.solutions.neurical.PinnSolution.loss_y_value</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.modules.html">reservoirflow.solutions.neurical.PinnSolution.modules</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.mtia.html">reservoirflow.solutions.neurical.PinnSolution.mtia</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.named_buffers.html">reservoirflow.solutions.neurical.PinnSolution.named_buffers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.named_children.html">reservoirflow.solutions.neurical.PinnSolution.named_children</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.named_modules.html">reservoirflow.solutions.neurical.PinnSolution.named_modules</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.named_parameters.html">reservoirflow.solutions.neurical.PinnSolution.named_parameters</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.parameters.html">reservoirflow.solutions.neurical.PinnSolution.parameters</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.plot.html">reservoirflow.solutions.neurical.PinnSolution.plot</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.predict.html">reservoirflow.solutions.neurical.PinnSolution.predict</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.register_backward_hook.html">reservoirflow.solutions.neurical.PinnSolution.register_backward_hook</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.register_buffer.html">reservoirflow.solutions.neurical.PinnSolution.register_buffer</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.register_forward_hook.html">reservoirflow.solutions.neurical.PinnSolution.register_forward_hook</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.register_forward_pre_hook.html">reservoirflow.solutions.neurical.PinnSolution.register_forward_pre_hook</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.register_full_backward_hook.html">reservoirflow.solutions.neurical.PinnSolution.register_full_backward_hook</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.register_full_backward_pre_hook.html">reservoirflow.solutions.neurical.PinnSolution.register_full_backward_pre_hook</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.register_load_state_dict_post_hook.html">reservoirflow.solutions.neurical.PinnSolution.register_load_state_dict_post_hook</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.register_load_state_dict_pre_hook.html">reservoirflow.solutions.neurical.PinnSolution.register_load_state_dict_pre_hook</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.register_module.html">reservoirflow.solutions.neurical.PinnSolution.register_module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.register_parameter.html">reservoirflow.solutions.neurical.PinnSolution.register_parameter</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.register_state_dict_post_hook.html">reservoirflow.solutions.neurical.PinnSolution.register_state_dict_post_hook</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.register_state_dict_pre_hook.html">reservoirflow.solutions.neurical.PinnSolution.register_state_dict_pre_hook</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.requires_grad_.html">reservoirflow.solutions.neurical.PinnSolution.requires_grad_</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.run.html">reservoirflow.solutions.neurical.PinnSolution.run</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.set_extra_state.html">reservoirflow.solutions.neurical.PinnSolution.set_extra_state</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.set_submodule.html">reservoirflow.solutions.neurical.PinnSolution.set_submodule</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.share_memory.html">reservoirflow.solutions.neurical.PinnSolution.share_memory</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.solve.html">reservoirflow.solutions.neurical.PinnSolution.solve</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.state_dict.html">reservoirflow.solutions.neurical.PinnSolution.state_dict</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.to.html">reservoirflow.solutions.neurical.PinnSolution.to</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.to_empty.html">reservoirflow.solutions.neurical.PinnSolution.to_empty</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.train.html">reservoirflow.solutions.neurical.PinnSolution.train</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.type.html">reservoirflow.solutions.neurical.PinnSolution.type</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.update_pressures.html">reservoirflow.solutions.neurical.PinnSolution.update_pressures</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.update_rates.html">reservoirflow.solutions.neurical.PinnSolution.update_rates</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.xpu.html">reservoirflow.solutions.neurical.PinnSolution.xpu</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.neurical.PinnSolution.zero_grad.html">reservoirflow.solutions.neurical.PinnSolution.zero_grad</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.solutions.numerical.html">numerical</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3 has-children"><a class="reference internal" href="reservoirflow.solutions.numerical.FdmSolution.html">FdmSolution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FdmSolution.name.html">reservoirflow.solutions.numerical.FdmSolution.name</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FdmSolution.total_error.html">reservoirflow.solutions.numerical.FdmSolution.total_error</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FdmSolution.check_MB.html">reservoirflow.solutions.numerical.FdmSolution.check_MB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FdmSolution.check_MB_nsteps.html">reservoirflow.solutions.numerical.FdmSolution.check_MB_nsteps</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FdmSolution.get_cell_eq.html">reservoirflow.solutions.numerical.FdmSolution.get_cell_eq</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FdmSolution.get_cells_eq.html">reservoirflow.solutions.numerical.FdmSolution.get_cells_eq</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FdmSolution.get_matrices_symb.html">reservoirflow.solutions.numerical.FdmSolution.get_matrices_symb</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FdmSolution.get_matrices_vect.html">reservoirflow.solutions.numerical.FdmSolution.get_matrices_vect</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FdmSolution.run.html">reservoirflow.solutions.numerical.FdmSolution.run</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FdmSolution.solve.html">reservoirflow.solutions.numerical.FdmSolution.solve</a></li>
+</ul>
+</details></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="reservoirflow.solutions.numerical.FemSolution.html">FemSolution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FemSolution.name.html">reservoirflow.solutions.numerical.FemSolution.name</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FemSolution.total_error.html">reservoirflow.solutions.numerical.FemSolution.total_error</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FemSolution.check_MB.html">reservoirflow.solutions.numerical.FemSolution.check_MB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FemSolution.check_MB_nsteps.html">reservoirflow.solutions.numerical.FemSolution.check_MB_nsteps</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FemSolution.run.html">reservoirflow.solutions.numerical.FemSolution.run</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FemSolution.solve.html">reservoirflow.solutions.numerical.FemSolution.solve</a></li>
+</ul>
+</details></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="reservoirflow.solutions.numerical.FvmSolution.html">FvmSolution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FvmSolution.name.html">reservoirflow.solutions.numerical.FvmSolution.name</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FvmSolution.total_error.html">reservoirflow.solutions.numerical.FvmSolution.total_error</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FvmSolution.check_MB.html">reservoirflow.solutions.numerical.FvmSolution.check_MB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FvmSolution.check_MB_nsteps.html">reservoirflow.solutions.numerical.FvmSolution.check_MB_nsteps</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FvmSolution.run.html">reservoirflow.solutions.numerical.FvmSolution.run</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.FvmSolution.solve.html">reservoirflow.solutions.numerical.FvmSolution.solve</a></li>
+</ul>
+</details></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="reservoirflow.solutions.numerical.solvers.html">solvers</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.solvers.get_dsolver.html">reservoirflow.solutions.numerical.solvers.get_dsolver</a></li>
+<li class="toctree-l4"><a class="reference internal" href="reservoirflow.solutions.numerical.solvers.get_isolver.html">reservoirflow.solutions.numerical.solvers.get_isolver</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="reservoirflow.utils.html">utils</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.utils.helpers.html">helpers</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.helpers.fshape_warn.html">reservoirflow.utils.helpers.fshape_warn</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.helpers.get_boundary_str.html">reservoirflow.utils.helpers.get_boundary_str</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.helpers.get_fshape_str.html">reservoirflow.utils.helpers.get_fshape_str</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.helpers.get_points_str.html">reservoirflow.utils.helpers.get_points_str</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.helpers.get_verbose_str.html">reservoirflow.utils.helpers.get_verbose_str</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.helpers.intersection.html">reservoirflow.utils.helpers.intersection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.helpers.isin.html">reservoirflow.utils.helpers.isin</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.helpers.ispoints.html">reservoirflow.utils.helpers.ispoints</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.helpers.issametype.html">reservoirflow.utils.helpers.issametype</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.helpers.lru_cache.html">reservoirflow.utils.helpers.lru_cache</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.helpers.reformat.html">reservoirflow.utils.helpers.reformat</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.helpers.remove_diag.html">reservoirflow.utils.helpers.remove_diag</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.helpers.shape_error.html">reservoirflow.utils.helpers.shape_error</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.utils.profme.html">profme</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.profme.cProfiler.html">reservoirflow.utils.profme.cProfiler</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.profme.lProfiler.html">reservoirflow.utils.profme.lProfiler</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.profme.profile.html">reservoirflow.utils.profme.profile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.profme.timeit.html">reservoirflow.utils.profme.timeit</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.utils.pyvista.html">pyvista</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.add_desc.html">reservoirflow.utils.pyvista.add_desc</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.add_grid_labels.html">reservoirflow.utils.pyvista.add_grid_labels</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.add_ruler.html">reservoirflow.utils.pyvista.add_ruler</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.add_title.html">reservoirflow.utils.pyvista.add_title</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.add_wells.html">reservoirflow.utils.pyvista.add_wells</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.align_camera.html">reservoirflow.utils.pyvista.align_camera</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.decide_widget.html">reservoirflow.utils.pyvista.decide_widget</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.get_annotations.html">reservoirflow.utils.pyvista.get_annotations</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.get_cbar_dict.html">reservoirflow.utils.pyvista.get_cbar_dict</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.get_cdir.html">reservoirflow.utils.pyvista.get_cdir</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.get_colormap.html">reservoirflow.utils.pyvista.get_colormap</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.get_grid_plotter.html">reservoirflow.utils.pyvista.get_grid_plotter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.get_limits_fmt.html">reservoirflow.utils.pyvista.get_limits_fmt</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.get_model_plotter.html">reservoirflow.utils.pyvista.get_model_plotter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.get_model_values.html">reservoirflow.utils.pyvista.get_model_values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.get_text_locs.html">reservoirflow.utils.pyvista.get_text_locs</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.get_window_size.html">reservoirflow.utils.pyvista.get_window_size</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.save_gif.html">reservoirflow.utils.pyvista.save_gif</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.set_background_color.html">reservoirflow.utils.pyvista.set_background_color</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.set_mode.html">reservoirflow.utils.pyvista.set_mode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.set_plotter_backend.html">reservoirflow.utils.pyvista.set_plotter_backend</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.set_plotter_config.html">reservoirflow.utils.pyvista.set_plotter_config</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.set_text_color.html">reservoirflow.utils.pyvista.set_text_color</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.show_grid.html">reservoirflow.utils.pyvista.show_grid</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.utils.pyvista.show_model.html">reservoirflow.utils.pyvista.show_model</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="reservoirflow.wells.html">wells</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.wells.DirectionalWell.html">DirectionalWell</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.DirectionalWell.factors.html">reservoirflow.wells.DirectionalWell.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.DirectionalWell.name.html">reservoirflow.wells.DirectionalWell.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.DirectionalWell.unit.html">reservoirflow.wells.DirectionalWell.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.DirectionalWell.units.html">reservoirflow.wells.DirectionalWell.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.DirectionalWell.report.html">reservoirflow.wells.DirectionalWell.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.DirectionalWell.set_n_threads.html">reservoirflow.wells.DirectionalWell.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.DirectionalWell.set_units.html">reservoirflow.wells.DirectionalWell.set_units</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.wells.MultiCellWell.html">MultiCellWell</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.MultiCellWell.factors.html">reservoirflow.wells.MultiCellWell.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.MultiCellWell.name.html">reservoirflow.wells.MultiCellWell.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.MultiCellWell.unit.html">reservoirflow.wells.MultiCellWell.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.MultiCellWell.units.html">reservoirflow.wells.MultiCellWell.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.MultiCellWell.report.html">reservoirflow.wells.MultiCellWell.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.MultiCellWell.set_n_threads.html">reservoirflow.wells.MultiCellWell.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.MultiCellWell.set_units.html">reservoirflow.wells.MultiCellWell.set_units</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.wells.SingleCellWell.html">SingleCellWell</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.SingleCellWell.factors.html">reservoirflow.wells.SingleCellWell.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.SingleCellWell.name.html">reservoirflow.wells.SingleCellWell.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.SingleCellWell.unit.html">reservoirflow.wells.SingleCellWell.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.SingleCellWell.units.html">reservoirflow.wells.SingleCellWell.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.SingleCellWell.allow_synonyms.html">reservoirflow.wells.SingleCellWell.allow_synonyms</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.SingleCellWell.report.html">reservoirflow.wells.SingleCellWell.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.SingleCellWell.set_cell_id.html">reservoirflow.wells.SingleCellWell.set_cell_id</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.SingleCellWell.set_constrain.html">reservoirflow.wells.SingleCellWell.set_constrain</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.SingleCellWell.set_n_threads.html">reservoirflow.wells.SingleCellWell.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.SingleCellWell.set_props.html">reservoirflow.wells.SingleCellWell.set_props</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.SingleCellWell.set_q.html">reservoirflow.wells.SingleCellWell.set_q</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.SingleCellWell.set_r.html">reservoirflow.wells.SingleCellWell.set_r</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.SingleCellWell.set_s.html">reservoirflow.wells.SingleCellWell.set_s</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.SingleCellWell.set_units.html">reservoirflow.wells.SingleCellWell.set_units</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reservoirflow.wells.Well.html">Well</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.Well.factors.html">reservoirflow.wells.Well.factors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.Well.name.html">reservoirflow.wells.Well.name</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.Well.unit.html">reservoirflow.wells.Well.unit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.Well.units.html">reservoirflow.wells.Well.units</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.Well.report.html">reservoirflow.wells.Well.report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.Well.set_n_threads.html">reservoirflow.wells.Well.set_n_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reservoirflow.wells.Well.set_units.html">reservoirflow.wells.Well.set_units</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+</div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-home"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="API.html" class="nav-link">API</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page">fluids</li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="module-reservoirflow.fluids">
+<span id="fluids"></span><h1>fluids<a class="headerlink" href="#module-reservoirflow.fluids" title="Link to this heading">#</a></h1>
+<section id="id1">
+<h2>fluids<a class="headerlink" href="#id1" title="Link to this heading">#</a></h2>
+<dl class="simple">
+<dt>Information:</dt><dd><ul class="simple">
+<li><p>design pattern: inheritance, abstraction</p></li>
+<li><p>base class: <a class="reference external" href="/api/reservoirflow.fluids.Fluid.html">Fluid</a></p></li>
+<li><p>base class type: ABS (abstract)</p></li>
+</ul>
+</dd>
+</dl>
+</section>
+<p class="rubric">Classes</p>
+<div class="pst-scrollable-table-container"><table class="autosummary longtable table autosummary">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="reservoirflow.fluids.Fluid.html#reservoirflow.fluids.Fluid" title="reservoirflow.fluids.Fluid"><code class="xref py py-obj docutils literal notranslate"><span class="pre">Fluid</span></code></a>(unit, dtype, verbose)</p></td>
+<td><p>Abstract fluid class.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="reservoirflow.fluids.MultiPhaseFluid.html#reservoirflow.fluids.MultiPhaseFluid" title="reservoirflow.fluids.MultiPhaseFluid"><code class="xref py py-obj docutils literal notranslate"><span class="pre">MultiPhaseFluid</span></code></a>(**kwargs)</p></td>
+<td><p>MultiPhase fluid class.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="reservoirflow.fluids.SinglePhaseFluid.html#reservoirflow.fluids.SinglePhaseFluid" title="reservoirflow.fluids.SinglePhaseFluid"><code class="xref py py-obj docutils literal notranslate"><span class="pre">SinglePhaseFluid</span></code></a>([mu, B, rho, comp, unit, ...])</p></td>
+<td><p>SinglePhaseFluid fluid class.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="reservoirflow.fluids.ThreePhaseFluid.html#reservoirflow.fluids.ThreePhaseFluid" title="reservoirflow.fluids.ThreePhaseFluid"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ThreePhaseFluid</span></code></a>(**kwargs)</p></td>
+<td><p>ThreePhase fluid class.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="reservoirflow.fluids.TwoPhaseFluid.html#reservoirflow.fluids.TwoPhaseFluid" title="reservoirflow.fluids.TwoPhaseFluid"><code class="xref py py-obj docutils literal notranslate"><span class="pre">TwoPhaseFluid</span></code></a>(**kwargs)</p></td>
+<td><p>TwoPhase fluid class.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="line-block">
+<div class="line"><br /></div>
+</div>
+<section id="comments">
+<h2>Comments 💬<a class="headerlink" href="#comments" title="Link to this heading">#</a></h2>
+<!---
+- usage in rst files:
+.. include:: /_static/comments_section.md
+   :parser: myst_parser.sphinx_
+
+- usage in ipynb files:
+```{include} /_static/comments_section.md
+```
+-->
+<p>Feel free to make a comment, ask a question, or share your opinion about this specific content.
+Please keep in mind the <a class="reference external" href="/community/commenting_guidelines.html">Commenting Guidelines ⚖</a>.</p>
+    <script>
+        let giscusTheme = localStorage.theme;
+        let giscusAttributes = {
+            "src": "https://giscus.app/client.js",
+            "data-repo": "hiesabx/reservoirflow",
+            "data-repo-id": "R_kgDOG3v41g",
+            "data-category": "Documentation",
+            "data-category-id": "DIC_kwDOG3v41s4CpxFL",
+            "data-mapping": "pathname",
+            "data-strict": "1",
+            "data-reactions-enabled": "1",
+            "data-emit-metadata": "0",
+            "data-input-position": "bottom",
+            "data-theme": giscusTheme,
+            "data-lang": "en",
+            "data-loading": "lazy",
+            "crossorigin": "anonymous",
+            "async": ""};
+        let giscusScript = document.createElement("script");
+        Object.entries(giscusAttributes).forEach(([key, value]) => giscusScript.setAttribute(key, value));
+        document.getElementById("comments").appendChild(giscusScript);
+    </script><!---
+```{raw} html
+---
+class: only-light
+---
+    <script src="https://giscus.app/client.js"
+        data-repo="hiesabx/reservoirflow_comments"
+        data-repo-id="R_kgDOKTqNNg"
+        data-category="General"
+        data-category-id="DIC_kwDOKTqNNs4Cgs8l"
+        data-mapping="pathname"
+        data-strict="1"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="dark"
+        data-lang="en"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async
+    >
+    </script>
+```
+
+```{raw} html
+---
+class: only-dark
+---
+    <script src="https://giscus.app/client.js"
+        data-repo="hiesabx/reservoirflow_comments"
+        data-repo-id="R_kgDOKTqNNg"
+        data-category="General"
+        data-category-id="DIC_kwDOKTqNNs4Cgs8l"
+        data-mapping="pathname"
+        data-strict="1"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="light"
+        data-lang="en"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async
+    >
+    </script>
+```
+
+
+```{raw} html
+---
+class: only-dark
+---
+    <script
+        type="text/javascript"
+        src="https://utteranc.es/client.js"
+        async="async"
+        repo="hiesabx/reservoirflow_comments"
+        issue-term="pathname"
+        theme="github-dark"
+        label="comments 💬"
+        crossorigin="anonymous"
+    >
+    </script>
+```
+
+```{raw} html
+---
+class: only-light
+---
+    <script
+        type="text/javascript"
+        src="https://utteranc.es/client.js"
+        async="async"
+        repo="hiesabx/reservoirflow_comments"
+        issue-term="pathname"
+        theme="github-light"
+        label="comments 💬"
+        crossorigin="anonymous"
+    >
+    </script>
+```
+--></section>
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="reservoirflow.backends.JAX.transpose.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">reservoirflow.backends.JAX.transpose</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="reservoirflow.fluids.Fluid.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Fluid</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav class="bd-toc-nav page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">fluids</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#comments">Comments 💬</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Developed by Hiesab. Third-party components are copyrighted by their respective authors.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+</div>
+
+  </footer>
+  </body>
+</html>

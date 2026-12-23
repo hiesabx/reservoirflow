@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.call\_super\_init
+===============================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. autoattribute:: PinnSolution.call_super_init

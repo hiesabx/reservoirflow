@@ -1,0 +1,6 @@
+reservoirflow.solutions.numerical.FdmSolution.get\_matrices\_vect
+=================================================================
+
+.. currentmodule:: reservoirflow.solutions.numerical
+
+.. automethod:: FdmSolution.get_matrices_vect

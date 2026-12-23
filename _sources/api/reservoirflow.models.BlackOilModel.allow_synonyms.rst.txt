@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.allow\_synonyms
+==================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: BlackOilModel.allow_synonyms

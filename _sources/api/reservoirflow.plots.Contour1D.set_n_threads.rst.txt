@@ -1,0 +1,6 @@
+reservoirflow.plots.Contour1D.set\_n\_threads
+=============================================
+
+.. currentmodule:: reservoirflow.plots
+
+.. automethod:: Contour1D.set_n_threads

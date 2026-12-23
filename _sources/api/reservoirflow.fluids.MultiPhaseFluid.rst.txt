@@ -1,0 +1,59 @@
+MultiPhaseFluid
+===============
+
+.. currentmodule:: reservoirflow.fluids
+
+.. autoclass:: MultiPhaseFluid
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~MultiPhaseFluid.factors
+      
+      
+        ~MultiPhaseFluid.name
+      
+      
+        ~MultiPhaseFluid.unit
+      
+      
+        ~MultiPhaseFluid.units
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~MultiPhaseFluid.allow_synonyms
+      
+      
+        ~MultiPhaseFluid.report
+      
+      
+        ~MultiPhaseFluid.set_comp
+      
+      
+        ~MultiPhaseFluid.set_n_threads
+      
+      
+        ~MultiPhaseFluid.set_units
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

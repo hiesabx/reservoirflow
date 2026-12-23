@@ -1,0 +1,6 @@
+reservoirflow.scalers.DummyScaler.inverse\_transform
+====================================================
+
+.. currentmodule:: reservoirflow.scalers
+
+.. automethod:: DummyScaler.inverse_transform

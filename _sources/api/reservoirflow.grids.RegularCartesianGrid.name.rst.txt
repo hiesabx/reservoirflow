@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.name
+=============================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. autoattribute:: RegularCartesianGrid.name

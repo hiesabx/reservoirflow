@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.register\_load\_state\_dict\_post\_hook
+=====================================================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.register_load_state_dict_post_hook

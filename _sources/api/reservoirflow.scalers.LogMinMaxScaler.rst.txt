@@ -1,0 +1,56 @@
+LogMinMaxScaler
+===============
+
+.. currentmodule:: reservoirflow.scalers
+
+.. autoclass:: LogMinMaxScaler
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~LogMinMaxScaler.name
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~LogMinMaxScaler.fit
+      
+      
+        ~LogMinMaxScaler.fit_transform
+      
+      
+        ~LogMinMaxScaler.get_factors
+      
+      
+        ~LogMinMaxScaler.inverse_transform
+      
+      
+        ~LogMinMaxScaler.set_input_range
+      
+      
+        ~LogMinMaxScaler.set_output_range
+      
+      
+        ~LogMinMaxScaler.transform
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

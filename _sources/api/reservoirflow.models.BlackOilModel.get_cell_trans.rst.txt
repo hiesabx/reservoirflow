@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.get\_cell\_trans
+===================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: BlackOilModel.get_cell_trans

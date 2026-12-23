@@ -1,0 +1,59 @@
+IrregularCartesianGrid
+======================
+
+.. currentmodule:: reservoirflow.grids
+
+.. autoclass:: IrregularCartesianGrid
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~IrregularCartesianGrid.factors
+      
+      
+        ~IrregularCartesianGrid.name
+      
+      
+        ~IrregularCartesianGrid.unit
+      
+      
+        ~IrregularCartesianGrid.units
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~IrregularCartesianGrid.allow_synonyms
+      
+      
+        ~IrregularCartesianGrid.report
+      
+      
+        ~IrregularCartesianGrid.set_comp
+      
+      
+        ~IrregularCartesianGrid.set_n_threads
+      
+      
+        ~IrregularCartesianGrid.set_units
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.set\_n\_threads
+==================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: BlackOilModel.set_n_threads

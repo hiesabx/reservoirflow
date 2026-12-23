@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.save\_gif
+============================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: BlackOilModel.save_gif

@@ -1,0 +1,6 @@
+reservoirflow.solutions.numerical.FemSolution.total\_error
+==========================================================
+
+.. currentmodule:: reservoirflow.solutions.numerical
+
+.. autoproperty:: FemSolution.total_error

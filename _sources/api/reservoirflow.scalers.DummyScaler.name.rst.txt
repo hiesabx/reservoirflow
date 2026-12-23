@@ -1,0 +1,6 @@
+reservoirflow.scalers.DummyScaler.name
+======================================
+
+.. currentmodule:: reservoirflow.scalers
+
+.. autoattribute:: DummyScaler.name

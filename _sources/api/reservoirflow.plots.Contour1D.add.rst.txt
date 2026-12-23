@@ -1,0 +1,6 @@
+reservoirflow.plots.Contour1D.add
+=================================
+
+.. currentmodule:: reservoirflow.plots
+
+.. automethod:: Contour1D.add

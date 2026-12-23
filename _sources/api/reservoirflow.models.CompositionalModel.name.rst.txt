@@ -1,0 +1,6 @@
+reservoirflow.models.CompositionalModel.name
+============================================
+
+.. currentmodule:: reservoirflow.models
+
+.. autoattribute:: CompositionalModel.name

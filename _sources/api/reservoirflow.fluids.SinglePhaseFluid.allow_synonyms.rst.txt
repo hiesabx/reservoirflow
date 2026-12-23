@@ -1,0 +1,6 @@
+reservoirflow.fluids.SinglePhaseFluid.allow\_synonyms
+=====================================================
+
+.. currentmodule:: reservoirflow.fluids
+
+.. automethod:: SinglePhaseFluid.allow_synonyms

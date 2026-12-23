@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.update\_boundaries\_rates\_nsteps
+====================================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: BlackOilModel.update_boundaries_rates_nsteps

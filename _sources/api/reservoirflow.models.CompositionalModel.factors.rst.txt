@@ -1,0 +1,6 @@
+reservoirflow.models.CompositionalModel.factors
+===============================================
+
+.. currentmodule:: reservoirflow.models
+
+.. autoattribute:: CompositionalModel.factors

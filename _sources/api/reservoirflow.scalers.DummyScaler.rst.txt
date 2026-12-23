@@ -1,0 +1,56 @@
+DummyScaler
+===========
+
+.. currentmodule:: reservoirflow.scalers
+
+.. autoclass:: DummyScaler
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~DummyScaler.name
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~DummyScaler.fit
+      
+      
+        ~DummyScaler.fit_transform
+      
+      
+        ~DummyScaler.get_factors
+      
+      
+        ~DummyScaler.inverse_transform
+      
+      
+        ~DummyScaler.set_input_range
+      
+      
+        ~DummyScaler.set_output_range
+      
+      
+        ~DummyScaler.transform
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

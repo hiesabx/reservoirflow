@@ -1,0 +1,6 @@
+reservoirflow.grids.RadialGrid.allow\_synonyms
+==============================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: RadialGrid.allow_synonyms

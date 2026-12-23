@@ -1,0 +1,6 @@
+reservoirflow.fluids.MultiPhaseFluid.set\_n\_threads
+====================================================
+
+.. currentmodule:: reservoirflow.fluids
+
+.. automethod:: MultiPhaseFluid.set_n_threads

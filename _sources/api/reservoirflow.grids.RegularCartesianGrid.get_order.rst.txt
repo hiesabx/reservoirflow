@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.get\_order
+===================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: RegularCartesianGrid.get_order

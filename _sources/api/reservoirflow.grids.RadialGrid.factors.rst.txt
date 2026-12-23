@@ -1,0 +1,6 @@
+reservoirflow.grids.RadialGrid.factors
+======================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. autoattribute:: RadialGrid.factors

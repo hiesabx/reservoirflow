@@ -1,0 +1,6 @@
+reservoirflow.plots.Contour1D.name
+==================================
+
+.. currentmodule:: reservoirflow.plots
+
+.. autoattribute:: Contour1D.name

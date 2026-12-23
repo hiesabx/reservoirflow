@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.allow\_synonyms
+========================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: RegularCartesianGrid.allow_synonyms

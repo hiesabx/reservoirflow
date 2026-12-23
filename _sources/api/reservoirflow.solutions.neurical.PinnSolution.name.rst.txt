@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.name
+==================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. autoattribute:: PinnSolution.name

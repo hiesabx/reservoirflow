@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.dump\_patches
+===========================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. autoattribute:: PinnSolution.dump_patches

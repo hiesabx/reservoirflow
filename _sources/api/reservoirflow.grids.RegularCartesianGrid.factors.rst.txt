@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.factors
+================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. autoattribute:: RegularCartesianGrid.factors

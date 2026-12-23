@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.get\_pyvista\_grid
+===========================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: RegularCartesianGrid.get_pyvista_grid

@@ -1,0 +1,6 @@
+reservoirflow.scalers.DummyScaler.fit
+=====================================
+
+.. currentmodule:: reservoirflow.scalers
+
+.. automethod:: DummyScaler.fit

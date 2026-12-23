@@ -1,0 +1,6 @@
+reservoirflow.plots.Contour1D.plot\_case
+========================================
+
+.. currentmodule:: reservoirflow.plots
+
+.. automethod:: Contour1D.plot_case

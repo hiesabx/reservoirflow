@@ -1,0 +1,6 @@
+reservoirflow.plots.Plot2D.add
+==============================
+
+.. currentmodule:: reservoirflow.plots
+
+.. automethod:: Plot2D.add

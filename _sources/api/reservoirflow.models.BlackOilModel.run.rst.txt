@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.run
+======================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: BlackOilModel.run

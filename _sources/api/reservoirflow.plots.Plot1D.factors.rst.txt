@@ -1,0 +1,6 @@
+reservoirflow.plots.Plot1D.factors
+==================================
+
+.. currentmodule:: reservoirflow.plots
+
+.. autoattribute:: Plot1D.factors

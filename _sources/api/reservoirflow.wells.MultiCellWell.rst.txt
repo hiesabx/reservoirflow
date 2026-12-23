@@ -1,0 +1,53 @@
+MultiCellWell
+=============
+
+.. currentmodule:: reservoirflow.wells
+
+.. autoclass:: MultiCellWell
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~MultiCellWell.factors
+      
+      
+        ~MultiCellWell.name
+      
+      
+        ~MultiCellWell.unit
+      
+      
+        ~MultiCellWell.units
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~MultiCellWell.report
+      
+      
+        ~MultiCellWell.set_n_threads
+      
+      
+        ~MultiCellWell.set_units
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

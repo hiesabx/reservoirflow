@@ -1,0 +1,6 @@
+reservoirflow.scalers.MinMaxScaler.inverse\_transform
+=====================================================
+
+.. currentmodule:: reservoirflow.scalers
+
+.. automethod:: MinMaxScaler.inverse_transform

@@ -1,0 +1,6 @@
+reservoirflow.solutions.analytical.D1P3Solution.total\_error
+============================================================
+
+.. currentmodule:: reservoirflow.solutions.analytical
+
+.. autoproperty:: D1P3Solution.total_error

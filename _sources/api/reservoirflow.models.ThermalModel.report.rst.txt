@@ -1,0 +1,6 @@
+reservoirflow.models.ThermalModel.report
+========================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: ThermalModel.report

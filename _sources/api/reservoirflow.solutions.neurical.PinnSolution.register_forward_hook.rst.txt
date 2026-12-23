@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.register\_forward\_hook
+=====================================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.register_forward_hook

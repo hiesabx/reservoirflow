@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.calc\_b\_term
+================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: BlackOilModel.calc_b_term

@@ -1,0 +1,6 @@
+reservoirflow.wells.DirectionalWell.set\_n\_threads
+===================================================
+
+.. currentmodule:: reservoirflow.wells
+
+.. automethod:: DirectionalWell.set_n_threads

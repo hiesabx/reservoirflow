@@ -1,0 +1,264 @@
+PinnSolution
+============
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. autoclass:: PinnSolution
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~PinnSolution.T_destination
+      
+      
+        ~PinnSolution.call_super_init
+      
+      
+        ~PinnSolution.dump_patches
+      
+      
+        ~PinnSolution.name
+      
+      
+        ~PinnSolution.total_error
+      
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~PinnSolution.add
+      
+      
+        ~PinnSolution.add_module
+      
+      
+        ~PinnSolution.apply
+      
+      
+        ~PinnSolution.as_tensor
+      
+      
+        ~PinnSolution.assert_data
+      
+      
+        ~PinnSolution.bfloat16
+      
+      
+        ~PinnSolution.buffers
+      
+      
+        ~PinnSolution.check_MB
+      
+      
+        ~PinnSolution.check_MB_nsteps
+      
+      
+        ~PinnSolution.children
+      
+      
+        ~PinnSolution.closure
+      
+      
+        ~PinnSolution.compile
+      
+      
+        ~PinnSolution.cpu
+      
+      
+        ~PinnSolution.cuda
+      
+      
+        ~PinnSolution.double
+      
+      
+        ~PinnSolution.early_stop
+      
+      
+        ~PinnSolution.eval
+      
+      
+        ~PinnSolution.extra_repr
+      
+      
+        ~PinnSolution.fit
+      
+      
+        ~PinnSolution.float
+      
+      
+        ~PinnSolution.forward
+      
+      
+        ~PinnSolution.generate_data
+      
+      
+        ~PinnSolution.get_buffer
+      
+      
+        ~PinnSolution.get_extra_state
+      
+      
+        ~PinnSolution.get_network
+      
+      
+        ~PinnSolution.get_parameter
+      
+      
+        ~PinnSolution.get_submodule
+      
+      
+        ~PinnSolution.gradient
+      
+      
+        ~PinnSolution.half
+      
+      
+        ~PinnSolution.init_optimizer
+      
+      
+        ~PinnSolution.ipu
+      
+      
+        ~PinnSolution.load_state_dict
+      
+      
+        ~PinnSolution.loss
+      
+      
+        ~PinnSolution.loss_r
+      
+      
+        ~PinnSolution.loss_y
+      
+      
+        ~PinnSolution.loss_y_value
+      
+      
+        ~PinnSolution.modules
+      
+      
+        ~PinnSolution.mtia
+      
+      
+        ~PinnSolution.named_buffers
+      
+      
+        ~PinnSolution.named_children
+      
+      
+        ~PinnSolution.named_modules
+      
+      
+        ~PinnSolution.named_parameters
+      
+      
+        ~PinnSolution.parameters
+      
+      
+        ~PinnSolution.plot
+      
+      
+        ~PinnSolution.predict
+      
+      
+        ~PinnSolution.register_backward_hook
+      
+      
+        ~PinnSolution.register_buffer
+      
+      
+        ~PinnSolution.register_forward_hook
+      
+      
+        ~PinnSolution.register_forward_pre_hook
+      
+      
+        ~PinnSolution.register_full_backward_hook
+      
+      
+        ~PinnSolution.register_full_backward_pre_hook
+      
+      
+        ~PinnSolution.register_load_state_dict_post_hook
+      
+      
+        ~PinnSolution.register_load_state_dict_pre_hook
+      
+      
+        ~PinnSolution.register_module
+      
+      
+        ~PinnSolution.register_parameter
+      
+      
+        ~PinnSolution.register_state_dict_post_hook
+      
+      
+        ~PinnSolution.register_state_dict_pre_hook
+      
+      
+        ~PinnSolution.requires_grad_
+      
+      
+        ~PinnSolution.run
+      
+      
+        ~PinnSolution.set_extra_state
+      
+      
+        ~PinnSolution.set_submodule
+      
+      
+        ~PinnSolution.share_memory
+      
+      
+        ~PinnSolution.solve
+      
+      
+        ~PinnSolution.state_dict
+      
+      
+        ~PinnSolution.to
+      
+      
+        ~PinnSolution.to_empty
+      
+      
+        ~PinnSolution.train
+      
+      
+        ~PinnSolution.type
+      
+      
+        ~PinnSolution.update_pressures
+      
+      
+        ~PinnSolution.update_rates
+      
+      
+        ~PinnSolution.xpu
+      
+      
+        ~PinnSolution.zero_grad
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

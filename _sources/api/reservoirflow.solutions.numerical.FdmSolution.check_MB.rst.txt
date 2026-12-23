@@ -1,0 +1,6 @@
+reservoirflow.solutions.numerical.FdmSolution.check\_MB
+=======================================================
+
+.. currentmodule:: reservoirflow.solutions.numerical
+
+.. automethod:: FdmSolution.check_MB

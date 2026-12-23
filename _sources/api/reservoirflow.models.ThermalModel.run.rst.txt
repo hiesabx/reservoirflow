@@ -1,0 +1,6 @@
+reservoirflow.models.ThermalModel.run
+=====================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: ThermalModel.run

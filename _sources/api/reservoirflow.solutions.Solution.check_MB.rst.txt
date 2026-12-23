@@ -1,0 +1,6 @@
+reservoirflow.solutions.Solution.check\_MB
+==========================================
+
+.. currentmodule:: reservoirflow.solutions
+
+.. automethod:: Solution.check_MB

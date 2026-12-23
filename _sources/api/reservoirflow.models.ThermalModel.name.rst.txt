@@ -1,0 +1,6 @@
+reservoirflow.models.ThermalModel.name
+======================================
+
+.. currentmodule:: reservoirflow.models
+
+.. autoattribute:: ThermalModel.name

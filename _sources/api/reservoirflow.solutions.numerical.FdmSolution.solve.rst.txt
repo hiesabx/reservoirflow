@@ -1,0 +1,6 @@
+reservoirflow.solutions.numerical.FdmSolution.solve
+===================================================
+
+.. currentmodule:: reservoirflow.solutions.numerical
+
+.. automethod:: FdmSolution.solve

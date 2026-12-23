@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.forward
+=====================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.forward

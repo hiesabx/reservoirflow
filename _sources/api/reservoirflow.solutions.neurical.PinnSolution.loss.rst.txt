@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.loss
+==================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.loss

@@ -1,0 +1,6 @@
+reservoirflow.fluids.TwoPhaseFluid.set\_comp
+============================================
+
+.. currentmodule:: reservoirflow.fluids
+
+.. automethod:: TwoPhaseFluid.set_comp

@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.DeepONetSolution.total\_error
+==============================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. autoproperty:: DeepONetSolution.total_error

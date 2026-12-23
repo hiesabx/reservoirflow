@@ -1,0 +1,6 @@
+reservoirflow.scalers.LogMinMaxScaler.transform
+===============================================
+
+.. currentmodule:: reservoirflow.scalers
+
+.. automethod:: LogMinMaxScaler.transform

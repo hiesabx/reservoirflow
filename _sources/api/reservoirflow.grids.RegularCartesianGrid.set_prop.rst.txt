@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.set\_prop
+==================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: RegularCartesianGrid.set_prop

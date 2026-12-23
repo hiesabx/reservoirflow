@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.is\_homogeneous
+========================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. autoproperty:: RegularCartesianGrid.is_homogeneous

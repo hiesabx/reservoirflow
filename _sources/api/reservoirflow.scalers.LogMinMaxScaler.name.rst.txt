@@ -1,0 +1,6 @@
+reservoirflow.scalers.LogMinMaxScaler.name
+==========================================
+
+.. currentmodule:: reservoirflow.scalers
+
+.. autoattribute:: LogMinMaxScaler.name

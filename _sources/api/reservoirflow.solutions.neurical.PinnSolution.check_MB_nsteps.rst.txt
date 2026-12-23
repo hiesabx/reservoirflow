@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.check\_MB\_nsteps
+===============================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.check_MB_nsteps

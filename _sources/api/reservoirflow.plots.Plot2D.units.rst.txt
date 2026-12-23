@@ -1,0 +1,6 @@
+reservoirflow.plots.Plot2D.units
+================================
+
+.. currentmodule:: reservoirflow.plots
+
+.. autoattribute:: Plot2D.units

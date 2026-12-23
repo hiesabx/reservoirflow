@@ -1,0 +1,6 @@
+reservoirflow.models.ThermalModel.set\_comp
+===========================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: ThermalModel.set_comp

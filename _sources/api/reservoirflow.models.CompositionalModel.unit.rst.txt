@@ -1,0 +1,6 @@
+reservoirflow.models.CompositionalModel.unit
+============================================
+
+.. currentmodule:: reservoirflow.models
+
+.. autoattribute:: CompositionalModel.unit

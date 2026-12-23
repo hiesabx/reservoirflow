@@ -1,0 +1,254 @@
+RegularCartesianGrid
+====================
+
+.. currentmodule:: reservoirflow.grids
+
+.. autoclass:: RegularCartesianGrid
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~RegularCartesianGrid.factors
+      
+      
+        ~RegularCartesianGrid.is_anisotropic
+      
+      
+        ~RegularCartesianGrid.is_heterogeneous
+      
+      
+        ~RegularCartesianGrid.is_homogeneous
+      
+      
+        ~RegularCartesianGrid.is_irregular
+      
+      
+        ~RegularCartesianGrid.is_isotropic
+      
+      
+        ~RegularCartesianGrid.is_regular
+      
+      
+        ~RegularCartesianGrid.name
+      
+      
+        ~RegularCartesianGrid.unit
+      
+      
+        ~RegularCartesianGrid.units
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~RegularCartesianGrid.allow_synonyms
+      
+      
+        ~RegularCartesianGrid.extract_boundaries
+      
+      
+        ~RegularCartesianGrid.get_D
+      
+      
+        ~RegularCartesianGrid.get_Vt
+      
+      
+        ~RegularCartesianGrid.get_boundaries
+      
+      
+        ~RegularCartesianGrid.get_cell_A
+      
+      
+        ~RegularCartesianGrid.get_cell_Ax
+      
+      
+        ~RegularCartesianGrid.get_cell_Ay
+      
+      
+        ~RegularCartesianGrid.get_cell_Az
+      
+      
+        ~RegularCartesianGrid.get_cell_G
+      
+      
+        ~RegularCartesianGrid.get_cell_V
+      
+      
+        ~RegularCartesianGrid.get_cell_boundaries
+      
+      
+        ~RegularCartesianGrid.get_cell_center
+      
+      
+        ~RegularCartesianGrid.get_cell_coords
+      
+      
+        ~RegularCartesianGrid.get_cell_d
+      
+      
+        ~RegularCartesianGrid.get_cell_dx
+      
+      
+        ~RegularCartesianGrid.get_cell_dy
+      
+      
+        ~RegularCartesianGrid.get_cell_dz
+      
+      
+        ~RegularCartesianGrid.get_cell_icoords
+      
+      
+        ~RegularCartesianGrid.get_cell_id
+      
+      
+        ~RegularCartesianGrid.get_cell_k
+      
+      
+        ~RegularCartesianGrid.get_cell_kx
+      
+      
+        ~RegularCartesianGrid.get_cell_ky
+      
+      
+        ~RegularCartesianGrid.get_cell_kz
+      
+      
+        ~RegularCartesianGrid.get_cell_neighbors
+      
+      
+        ~RegularCartesianGrid.get_cells_A
+      
+      
+        ~RegularCartesianGrid.get_cells_Ax
+      
+      
+        ~RegularCartesianGrid.get_cells_Ay
+      
+      
+        ~RegularCartesianGrid.get_cells_Az
+      
+      
+        ~RegularCartesianGrid.get_cells_G
+      
+      
+        ~RegularCartesianGrid.get_cells_G_diag_1
+      
+      
+        ~RegularCartesianGrid.get_cells_G_diag_2
+      
+      
+        ~RegularCartesianGrid.get_cells_G_diag_3
+      
+      
+        ~RegularCartesianGrid.get_cells_V
+      
+      
+        ~RegularCartesianGrid.get_cells_center
+      
+      
+        ~RegularCartesianGrid.get_cells_coords
+      
+      
+        ~RegularCartesianGrid.get_cells_d
+      
+      
+        ~RegularCartesianGrid.get_cells_dx
+      
+      
+        ~RegularCartesianGrid.get_cells_dy
+      
+      
+        ~RegularCartesianGrid.get_cells_dz
+      
+      
+        ~RegularCartesianGrid.get_cells_i
+      
+      
+        ~RegularCartesianGrid.get_cells_icoords
+      
+      
+        ~RegularCartesianGrid.get_cells_id
+      
+      
+        ~RegularCartesianGrid.get_cells_k
+      
+      
+        ~RegularCartesianGrid.get_corners
+      
+      
+        ~RegularCartesianGrid.get_fdir
+      
+      
+        ~RegularCartesianGrid.get_fshape
+      
+      
+        ~RegularCartesianGrid.get_n
+      
+      
+        ~RegularCartesianGrid.get_n_max
+      
+      
+        ~RegularCartesianGrid.get_ones
+      
+      
+        ~RegularCartesianGrid.get_order
+      
+      
+        ~RegularCartesianGrid.get_prop
+      
+      
+        ~RegularCartesianGrid.get_pyvista_grid
+      
+      
+        ~RegularCartesianGrid.get_shape
+      
+      
+        ~RegularCartesianGrid.get_zeros
+      
+      
+        ~RegularCartesianGrid.remove_boundaries
+      
+      
+        ~RegularCartesianGrid.report
+      
+      
+        ~RegularCartesianGrid.set_cell_value
+      
+      
+        ~RegularCartesianGrid.set_comp
+      
+      
+        ~RegularCartesianGrid.set_n_threads
+      
+      
+        ~RegularCartesianGrid.set_prop
+      
+      
+        ~RegularCartesianGrid.set_props
+      
+      
+        ~RegularCartesianGrid.set_units
+      
+      
+        ~RegularCartesianGrid.show
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

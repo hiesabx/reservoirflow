@@ -1,0 +1,6 @@
+reservoirflow.scalers.MinMaxScaler.get\_factors
+===============================================
+
+.. currentmodule:: reservoirflow.scalers
+
+.. automethod:: MinMaxScaler.get_factors

@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.update\_pressures
+===============================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.update_pressures

@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.get\_parameter
+============================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.get_parameter

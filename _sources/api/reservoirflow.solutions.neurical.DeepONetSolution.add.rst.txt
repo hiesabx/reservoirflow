@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.DeepONetSolution.add
+=====================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: DeepONetSolution.add

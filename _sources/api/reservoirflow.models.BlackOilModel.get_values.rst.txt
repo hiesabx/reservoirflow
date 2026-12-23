@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.get\_values
+==============================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: BlackOilModel.get_values

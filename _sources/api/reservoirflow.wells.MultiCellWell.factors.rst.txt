@@ -1,0 +1,6 @@
+reservoirflow.wells.MultiCellWell.factors
+=========================================
+
+.. currentmodule:: reservoirflow.wells
+
+.. autoattribute:: MultiCellWell.factors

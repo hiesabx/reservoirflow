@@ -1,0 +1,6 @@
+reservoirflow.models.CompositionalModel.print\_solutions
+========================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: CompositionalModel.print_solutions

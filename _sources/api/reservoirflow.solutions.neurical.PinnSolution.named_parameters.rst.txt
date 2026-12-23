@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.named\_parameters
+===============================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.named_parameters

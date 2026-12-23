@@ -1,0 +1,6 @@
+reservoirflow.wells.SingleCellWell.name
+=======================================
+
+.. currentmodule:: reservoirflow.wells
+
+.. autoattribute:: SingleCellWell.name

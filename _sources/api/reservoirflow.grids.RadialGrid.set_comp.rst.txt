@@ -1,0 +1,6 @@
+reservoirflow.grids.RadialGrid.set\_comp
+========================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: RadialGrid.set_comp

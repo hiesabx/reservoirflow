@@ -1,0 +1,6 @@
+reservoirflow.grids.IrregularCartesianGrid.set\_comp
+====================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: IrregularCartesianGrid.set_comp

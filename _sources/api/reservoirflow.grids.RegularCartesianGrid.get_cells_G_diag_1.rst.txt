@@ -1,0 +1,6 @@
+reservoirflow.grids.RegularCartesianGrid.get\_cells\_G\_diag\_1
+===============================================================
+
+.. currentmodule:: reservoirflow.grids
+
+.. automethod:: RegularCartesianGrid.get_cells_G_diag_1

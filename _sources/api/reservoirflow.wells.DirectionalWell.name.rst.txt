@@ -1,0 +1,6 @@
+reservoirflow.wells.DirectionalWell.name
+========================================
+
+.. currentmodule:: reservoirflow.wells
+
+.. autoattribute:: DirectionalWell.name

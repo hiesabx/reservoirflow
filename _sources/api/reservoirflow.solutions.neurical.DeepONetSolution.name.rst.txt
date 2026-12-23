@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.DeepONetSolution.name
+======================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. autoattribute:: DeepONetSolution.name

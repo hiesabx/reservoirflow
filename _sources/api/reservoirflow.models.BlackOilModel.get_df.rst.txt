@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.get\_df
+==========================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: BlackOilModel.get_df

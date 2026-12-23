@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.half
+==================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.half

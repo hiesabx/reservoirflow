@@ -1,0 +1,6 @@
+reservoirflow.wells.DirectionalWell.units
+=========================================
+
+.. currentmodule:: reservoirflow.wells
+
+.. autoattribute:: DirectionalWell.units

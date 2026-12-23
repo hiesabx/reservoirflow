@@ -1,0 +1,6 @@
+reservoirflow.models.CompositionalModel.set\_comp
+=================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: CompositionalModel.set_comp

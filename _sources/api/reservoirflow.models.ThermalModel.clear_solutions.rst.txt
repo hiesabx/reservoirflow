@@ -1,0 +1,6 @@
+reservoirflow.models.ThermalModel.clear\_solutions
+==================================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: ThermalModel.clear_solutions

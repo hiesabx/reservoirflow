@@ -1,0 +1,56 @@
+Plot
+====
+
+.. currentmodule:: reservoirflow.plots
+
+.. autoclass:: Plot
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~Plot.factors
+      
+      
+        ~Plot.name
+      
+      
+        ~Plot.unit
+      
+      
+        ~Plot.units
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~Plot.add
+      
+      
+        ~Plot.report
+      
+      
+        ~Plot.set_n_threads
+      
+      
+        ~Plot.set_units
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

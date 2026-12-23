@@ -1,0 +1,6 @@
+reservoirflow.solutions.Solution.total\_error
+=============================================
+
+.. currentmodule:: reservoirflow.solutions
+
+.. autoproperty:: Solution.total_error

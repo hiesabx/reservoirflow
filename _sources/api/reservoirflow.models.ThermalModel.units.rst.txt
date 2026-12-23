@@ -1,0 +1,6 @@
+reservoirflow.models.ThermalModel.units
+=======================================
+
+.. currentmodule:: reservoirflow.models
+
+.. autoattribute:: ThermalModel.units

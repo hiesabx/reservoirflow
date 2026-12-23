@@ -1,0 +1,6 @@
+reservoirflow.fluids.MultiPhaseFluid.report
+===========================================
+
+.. currentmodule:: reservoirflow.fluids
+
+.. automethod:: MultiPhaseFluid.report

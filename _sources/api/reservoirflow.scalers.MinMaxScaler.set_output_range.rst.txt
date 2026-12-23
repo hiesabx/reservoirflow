@@ -1,0 +1,6 @@
+reservoirflow.scalers.MinMaxScaler.set\_output\_range
+=====================================================
+
+.. currentmodule:: reservoirflow.scalers
+
+.. automethod:: MinMaxScaler.set_output_range

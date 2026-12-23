@@ -1,0 +1,6 @@
+reservoirflow.wells.MultiCellWell.set\_units
+============================================
+
+.. currentmodule:: reservoirflow.wells
+
+.. automethod:: MultiCellWell.set_units

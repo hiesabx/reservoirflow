@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.T\_destination
+============================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. autoattribute:: PinnSolution.T_destination

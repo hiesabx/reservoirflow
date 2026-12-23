@@ -1,0 +1,45 @@
+analytical
+==================================
+
+.. automodule:: reservoirflow.solutions.analytical
+
+   
+   
+   
+
+   
+   
+   
+
+   
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+      :toctree:
+      :template: class_custom.rst
+   
+      D1P1Solution
+      D1P2Solution
+      D1P3Solution
+      D2P1Solution
+      D2P2Solution
+      D2P3Solution
+      D3P1Solution
+      D3P2Solution
+      D3P3Solution
+   
+   
+
+   
+   
+   
+
+
+
+
+
+|
+
+.. include:: /_static/comments_section.md
+   :parser: myst_parser.sphinx_

@@ -1,0 +1,6 @@
+reservoirflow.solutions.numerical.FemSolution.name
+==================================================
+
+.. currentmodule:: reservoirflow.solutions.numerical
+
+.. autoattribute:: FemSolution.name

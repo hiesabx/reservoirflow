@@ -1,0 +1,6 @@
+reservoirflow.wells.MultiCellWell.set\_n\_threads
+=================================================
+
+.. currentmodule:: reservoirflow.wells
+
+.. automethod:: MultiCellWell.set_n_threads

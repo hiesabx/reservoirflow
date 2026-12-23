@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.load\_state\_dict
+===============================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.load_state_dict

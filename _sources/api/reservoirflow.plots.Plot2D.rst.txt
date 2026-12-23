@@ -1,0 +1,59 @@
+Plot2D
+======
+
+.. currentmodule:: reservoirflow.plots
+
+.. autoclass:: Plot2D
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~Plot2D.factors
+      
+      
+        ~Plot2D.name
+      
+      
+        ~Plot2D.unit
+      
+      
+        ~Plot2D.units
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~Plot2D.add
+      
+      
+        ~Plot2D.plot
+      
+      
+        ~Plot2D.report
+      
+      
+        ~Plot2D.set_n_threads
+      
+      
+        ~Plot2D.set_units
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst

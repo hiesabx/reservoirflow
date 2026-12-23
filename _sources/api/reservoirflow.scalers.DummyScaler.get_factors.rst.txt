@@ -1,0 +1,6 @@
+reservoirflow.scalers.DummyScaler.get\_factors
+==============================================
+
+.. currentmodule:: reservoirflow.scalers
+
+.. automethod:: DummyScaler.get_factors

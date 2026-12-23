@@ -1,0 +1,6 @@
+reservoirflow.solutions.neurical.PinnSolution.get\_submodule
+============================================================
+
+.. currentmodule:: reservoirflow.solutions.neurical
+
+.. automethod:: PinnSolution.get_submodule

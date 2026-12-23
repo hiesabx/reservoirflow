@@ -1,0 +1,6 @@
+reservoirflow.models.CompositionalModel.report
+==============================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: CompositionalModel.report

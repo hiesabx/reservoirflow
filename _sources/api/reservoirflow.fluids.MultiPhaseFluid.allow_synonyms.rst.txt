@@ -1,0 +1,6 @@
+reservoirflow.fluids.MultiPhaseFluid.allow\_synonyms
+====================================================
+
+.. currentmodule:: reservoirflow.fluids
+
+.. automethod:: MultiPhaseFluid.allow_synonyms

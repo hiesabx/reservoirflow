@@ -1,0 +1,6 @@
+reservoirflow.solutions.analytical.D1P1Solution.name
+====================================================
+
+.. currentmodule:: reservoirflow.solutions.analytical
+
+.. autoattribute:: D1P1Solution.name

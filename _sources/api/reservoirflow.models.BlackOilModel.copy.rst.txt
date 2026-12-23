@@ -1,0 +1,6 @@
+reservoirflow.models.BlackOilModel.copy
+=======================================
+
+.. currentmodule:: reservoirflow.models
+
+.. automethod:: BlackOilModel.copy

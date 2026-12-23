@@ -1,0 +1,83 @@
+ThermalModel
+============
+
+.. currentmodule:: reservoirflow.models
+
+.. autoclass:: ThermalModel
+   :show-inheritance:
+   
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+      :toctree:
+   
+      
+        ~ThermalModel.factors
+      
+      
+        ~ThermalModel.name
+      
+      
+        ~ThermalModel.unit
+      
+      
+        ~ThermalModel.units
+      
+   
+   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :toctree:
+   
+      
+      
+        ~ThermalModel.allow_synonyms
+      
+      
+        ~ThermalModel.clear_solutions
+      
+      
+        ~ThermalModel.compile
+      
+      
+        ~ThermalModel.get_solution
+      
+      
+        ~ThermalModel.get_solutions
+      
+      
+        ~ThermalModel.print_solutions
+      
+      
+        ~ThermalModel.report
+      
+      
+        ~ThermalModel.run
+      
+      
+        ~ThermalModel.set_comp
+      
+      
+        ~ThermalModel.set_n_threads
+      
+      
+        ~ThermalModel.set_solution
+      
+      
+        ~ThermalModel.set_units
+      
+      
+        ~ThermalModel.solve
+      
+   
+   
+
+|
+
+.. include:: /_static/comments_section.rst
